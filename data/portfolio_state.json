@@ -1,7 +1,7 @@
 {
-  "last_update": "2026-12-09",
-  "cash": 8884.55,
-  "total_value": 331110.55,
+  "last_update": "2026-12-10",
+  "cash": 7141.25,
+  "total_value": 340331.62,
   "holdings": {
     "MU": 74,
     "NVDA": 82,
@@ -12,7 +12,6 @@
     "CF": 172,
     "PSX": 75,
     "NEM": 180,
-    "DELL": 43,
     "GEV": 22,
     "VLO": 52,
     "OXY": 310,
@@ -20,7 +19,8 @@
     "MPC": 44,
     "HPE": 370,
     "EOG": 113,
-    "WST": 46
+    "WST": 46,
+    "HAS": 141
   },
   "note": "Synced with Backtest v3.1 (Total Return) on 2026-01-19",
   "action_history": [
@@ -410,6 +410,13 @@
       "type": "DIVIDEND",
       "amount": 6.82,
       "per_share": 0.175
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "HPE",
+      "type": "DIVIDEND",
+      "amount": 62.9,
+      "per_share": 0.17
     }
   ]
 }
