@@ -1798,7 +1798,7 @@
     "current_price": 39.61,
     "change_pct": 0.0,
     "market_cap": 12775515136,
-    "final_score": 64.5,
+    "final_score": 64.4,
     "rank": 14,
     "rank_change": 12,
     "tier": 1,
@@ -2937,7 +2937,7 @@
     "current_price": 244.86,
     "change_pct": 0.0,
     "market_cap": 54189051904,
-    "final_score": 63.4,
+    "final_score": 63.3,
     "rank": 23,
     "rank_change": 6,
     "tier": 1,
@@ -2957,7 +2957,7 @@
       "momentum": 12.2,
       "stability": 3.9,
       "risk": 1.6,
-      "consensus": 6.4,
+      "consensus": 6.3,
       "sentiment": 4.1
     },
     "signals": [],
@@ -3579,7 +3579,7 @@
       "momentum": 90,
       "stability": 40,
       "risk": 8,
-      "consensus": 65,
+      "consensus": 64,
       "sentiment": 94
     },
     "score_breakdown": {
@@ -4607,7 +4607,7 @@
       "momentum": 81,
       "stability": 44,
       "risk": 11,
-      "consensus": 68,
+      "consensus": 67,
       "sentiment": 56
     },
     "score_breakdown": {
@@ -7801,136 +7801,6 @@
     ]
   },
   {
-    "ticker": "DXCM",
-    "name": "덱스콤",
-    "name_en": "DexCom",
-    "exchange": "NASDAQ",
-    "sector": "헬스케어",
-    "current_price": 77.54,
-    "change_pct": 0.0,
-    "market_cap": 28627712000,
-    "final_score": 59.2,
-    "rank": 60,
-    "rank_change": -45,
-    "tier": 2,
-    "stats_bar": {
-      "fundamentals": 80,
-      "value": 29,
-      "momentum": 58,
-      "stability": 59,
-      "risk": 6,
-      "consensus": 67,
-      "sentiment": 70
-    },
-    "score_breakdown": {
-      "value": 5.8,
-      "growth": 16.0,
-      "profitability": 12.1,
-      "momentum": 11.7,
-      "stability": 3.0,
-      "risk": 0.3,
-      "consensus": 6.7,
-      "sentiment": 3.5
-    },
-    "signals": [],
-    "levels": {
-      "pivot": 78.16,
-      "r1": 79.42,
-      "r2": 81.3,
-      "s1": 76.28,
-      "s2": 75.02
-    },
-    "technical_analysis": {
-      "candle_pattern": {
-        "pattern": "hammer",
-        "signal": "bullish",
-        "date": "2026-12-15",
-        "name_kr": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호",
-        "name_en": "Hammer",
-        "desc_en": "Bottom reversal signal in downtrend"
-      },
-      "rsi": {
-        "value": 37.9,
-        "status": "bearish"
-      },
-      "volume": {
-        "pct_change": 16,
-        "status": "above_avg"
-      }
-    },
-    "consensus": {
-      "target_price": {
-        "low": 78.0,
-        "mean": 97.73077,
-        "high": 115.0
-      },
-      "recommendation": {
-        "score": 4.6,
-        "status": "Strong Buy",
-        "yahoo_mean": 1.42857,
-        "key": "strong_buy"
-      },
-      "financial_health": {
-        "per": 28.55,
-        "pbr": 10.67,
-        "revenue_growth": 11.2,
-        "eps_growth": 2.6,
-        "roe": 37.7,
-        "operating_margin": 24.0,
-        "debt_ratio": 54.9,
-        "current_ratio": 1.74
-      },
-      "last_updated": "2026-12-04 22:12:12"
-    },
-    "financial_health": {
-      "per": 28.55,
-      "pbr": 10.67,
-      "revenue_growth": 11.2,
-      "eps_growth": 2.6,
-      "roe": 37.7,
-      "operating_margin": 24.0,
-      "debt_ratio": 54.9,
-      "current_ratio": 1.74
-    },
-    "calendar": {
-      "next_earnings": "2027-02-11",
-      "last_earnings_date": "2026-10-29",
-      "last_eps_est": 0.67,
-      "last_eps_act": 0.73,
-      "last_surprise": 8.31
-    },
-    "related_peers": [
-      {
-        "ticker": "ABBV",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "WST",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "HUM",
-        "change_pct": 0.0
-      }
-    ],
-    "sector_rank": 8,
-    "similar_score_peers": [
-      {
-        "ticker": "MDLZ",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "CPAY",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "TWLO",
-        "change_pct": 0.0
-      }
-    ]
-  },
-  {
     "ticker": "DELL",
     "name": "델 테크놀로지스",
     "name_en": "Dell Technologies",
@@ -7940,8 +7810,8 @@
     "change_pct": 0.0,
     "market_cap": 185999638528,
     "final_score": 59.1,
-    "rank": 61,
-    "rank_change": -19,
+    "rank": 60,
+    "rank_change": -18,
     "tier": 2,
     "stats_bar": {
       "fundamentals": 56,
@@ -8044,6 +7914,136 @@
     "sector_rank": 14,
     "similar_score_peers": [
       {
+        "ticker": "MDLZ",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "CPAY",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "TWLO",
+        "change_pct": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "DXCM",
+    "name": "덱스콤",
+    "name_en": "DexCom",
+    "exchange": "NASDAQ",
+    "sector": "헬스케어",
+    "current_price": 77.54,
+    "change_pct": 0.0,
+    "market_cap": 28627712000,
+    "final_score": 59.1,
+    "rank": 61,
+    "rank_change": -46,
+    "tier": 2,
+    "stats_bar": {
+      "fundamentals": 80,
+      "value": 29,
+      "momentum": 58,
+      "stability": 59,
+      "risk": 6,
+      "consensus": 66,
+      "sentiment": 70
+    },
+    "score_breakdown": {
+      "value": 5.8,
+      "growth": 16.0,
+      "profitability": 12.1,
+      "momentum": 11.7,
+      "stability": 3.0,
+      "risk": 0.3,
+      "consensus": 6.7,
+      "sentiment": 3.5
+    },
+    "signals": [],
+    "levels": {
+      "pivot": 78.16,
+      "r1": 79.42,
+      "r2": 81.3,
+      "s1": 76.28,
+      "s2": 75.02
+    },
+    "technical_analysis": {
+      "candle_pattern": {
+        "pattern": "hammer",
+        "signal": "bullish",
+        "date": "2026-12-15",
+        "name_kr": "망치형",
+        "desc": "하락 추세에서 바닥 반전 신호",
+        "name_en": "Hammer",
+        "desc_en": "Bottom reversal signal in downtrend"
+      },
+      "rsi": {
+        "value": 37.9,
+        "status": "bearish"
+      },
+      "volume": {
+        "pct_change": 16,
+        "status": "above_avg"
+      }
+    },
+    "consensus": {
+      "target_price": {
+        "low": 78.0,
+        "mean": 97.73077,
+        "high": 115.0
+      },
+      "recommendation": {
+        "score": 4.6,
+        "status": "Strong Buy",
+        "yahoo_mean": 1.42857,
+        "key": "strong_buy"
+      },
+      "financial_health": {
+        "per": 28.55,
+        "pbr": 10.67,
+        "revenue_growth": 11.2,
+        "eps_growth": 2.6,
+        "roe": 37.7,
+        "operating_margin": 24.0,
+        "debt_ratio": 54.9,
+        "current_ratio": 1.74
+      },
+      "last_updated": "2026-12-04 22:12:12"
+    },
+    "financial_health": {
+      "per": 28.55,
+      "pbr": 10.67,
+      "revenue_growth": 11.2,
+      "eps_growth": 2.6,
+      "roe": 37.7,
+      "operating_margin": 24.0,
+      "debt_ratio": 54.9,
+      "current_ratio": 1.74
+    },
+    "calendar": {
+      "next_earnings": "2027-02-11",
+      "last_earnings_date": "2026-10-29",
+      "last_eps_est": 0.67,
+      "last_eps_act": 0.73,
+      "last_surprise": 8.31
+    },
+    "related_peers": [
+      {
+        "ticker": "ABBV",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "WST",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "HUM",
+        "change_pct": 0.0
+      }
+    ],
+    "sector_rank": 8,
+    "similar_score_peers": [
+      {
         "ticker": "CPAY",
         "change_pct": 0.0
       },
@@ -8052,7 +8052,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "DXCM",
+        "ticker": "DELL",
         "change_pct": 0.0
       }
     ]
@@ -8179,7 +8179,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "DELL",
+        "ticker": "DXCM",
         "change_pct": 0.0
       }
     ]
@@ -8295,7 +8295,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "DXCM",
+        "ticker": "DELL",
         "change_pct": 0.0
       },
       {
@@ -8426,11 +8426,11 @@
     "sector_rank": 16,
     "similar_score_peers": [
       {
-        "ticker": "DXCM",
+        "ticker": "DELL",
         "change_pct": 0.0
       },
       {
-        "ticker": "DELL",
+        "ticker": "DXCM",
         "change_pct": 0.0
       },
       {
@@ -8563,7 +8563,7 @@
     "sector_rank": 9,
     "similar_score_peers": [
       {
-        "ticker": "DELL",
+        "ticker": "DXCM",
         "change_pct": 0.0
       },
       {
@@ -8714,7 +8714,7 @@
     "current_price": 153.62,
     "change_pct": 0.0,
     "market_cap": 40599486464,
-    "final_score": 58.7,
+    "final_score": 58.6,
     "rank": 67,
     "rank_change": 20,
     "tier": 2,
@@ -9350,136 +9350,6 @@
     ]
   },
   {
-    "ticker": "PODD",
-    "name": "인슐릿",
-    "name_en": "Insulet",
-    "exchange": "NASDAQ",
-    "sector": "헬스케어",
-    "current_price": 137.24,
-    "change_pct": 0.0,
-    "market_cap": 9791721472,
-    "final_score": 58.1,
-    "rank": 72,
-    "rank_change": -33,
-    "tier": 2,
-    "stats_bar": {
-      "fundamentals": 83,
-      "value": 44,
-      "momentum": 28,
-      "stability": 50,
-      "risk": 27,
-      "consensus": 69,
-      "sentiment": 72
-    },
-    "score_breakdown": {
-      "value": 8.8,
-      "growth": 19.2,
-      "profitability": 10.0,
-      "momentum": 5.7,
-      "stability": 2.5,
-      "risk": 1.4,
-      "consensus": 6.9,
-      "sentiment": 3.6
-    },
-    "signals": [],
-    "levels": {
-      "pivot": 137.29,
-      "r1": 140.58,
-      "r2": 143.92,
-      "s1": 133.95,
-      "s2": 130.66
-    },
-    "technical_analysis": {
-      "candle_pattern": {
-        "pattern": "shooting_star",
-        "signal": "bearish",
-        "date": "2026-12-15",
-        "name_kr": "유성형",
-        "desc": "상승 추세에서 고점 반전 신호",
-        "name_en": "Shooting Star",
-        "desc_en": "Top reversal signal in uptrend"
-      },
-      "rsi": {
-        "value": 43.3,
-        "status": "bearish"
-      },
-      "volume": {
-        "pct_change": 1,
-        "status": "above_avg"
-      }
-    },
-    "consensus": {
-      "target_price": {
-        "low": 135.0,
-        "mean": 174.56522,
-        "high": 200.0
-      },
-      "recommendation": {
-        "score": 3.8,
-        "status": "Buy",
-        "yahoo_mean": 2.19231,
-        "key": "buy"
-      },
-      "financial_health": {
-        "per": 21.75,
-        "pbr": 5.85,
-        "revenue_growth": 19.2,
-        "eps_growth": 63.7,
-        "roe": 28.9,
-        "operating_margin": 18.4,
-        "debt_ratio": 65.8,
-        "current_ratio": 2.51
-      },
-      "last_updated": "2026-12-04 22:20:26"
-    },
-    "financial_health": {
-      "per": 21.75,
-      "pbr": 5.85,
-      "revenue_growth": 19.2,
-      "eps_growth": 63.7,
-      "roe": 28.9,
-      "operating_margin": 18.4,
-      "debt_ratio": 65.8,
-      "current_ratio": 2.51
-    },
-    "calendar": {
-      "next_earnings": "2027-02-17",
-      "last_earnings_date": "2026-11-04",
-      "last_eps_est": 1.59,
-      "last_eps_act": 1.99,
-      "last_surprise": 25.35
-    },
-    "related_peers": [
-      {
-        "ticker": "ABBV",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "WST",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "HUM",
-        "change_pct": 0.0
-      }
-    ],
-    "sector_rank": 10,
-    "similar_score_peers": [
-      {
-        "ticker": "DOW",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "MTB",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "XEL",
-        "change_pct": 0.0
-      }
-    ]
-  },
-  {
     "ticker": "KEY",
     "name": "키코프",
     "name_en": "KeyCorp",
@@ -9489,8 +9359,8 @@
     "change_pct": 0.0,
     "market_cap": 18321250304,
     "final_score": 58.1,
-    "rank": 73,
-    "rank_change": 12,
+    "rank": 72,
+    "rank_change": 13,
     "tier": 2,
     "stats_bar": {
       "fundamentals": 55,
@@ -9603,15 +9473,15 @@
     "sector_rank": 12,
     "similar_score_peers": [
       {
+        "ticker": "DOW",
+        "change_pct": 0.0
+      },
+      {
         "ticker": "MTB",
         "change_pct": 0.0
       },
       {
-        "ticker": "KIM",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "PODD",
+        "ticker": "XEL",
         "change_pct": 0.0
       }
     ]
@@ -9626,8 +9496,8 @@
     "change_pct": 0.0,
     "market_cap": 27115147264,
     "final_score": 58.1,
-    "rank": 74,
-    "rank_change": -14,
+    "rank": 73,
+    "rank_change": -13,
     "tier": 2,
     "stats_bar": {
       "fundamentals": 71,
@@ -9740,6 +9610,136 @@
     "sector_rank": 13,
     "similar_score_peers": [
       {
+        "ticker": "MTB",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "KIM",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "KEY",
+        "change_pct": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "PODD",
+    "name": "인슐릿",
+    "name_en": "Insulet",
+    "exchange": "NASDAQ",
+    "sector": "헬스케어",
+    "current_price": 137.24,
+    "change_pct": 0.0,
+    "market_cap": 9791721472,
+    "final_score": 58.1,
+    "rank": 74,
+    "rank_change": -35,
+    "tier": 2,
+    "stats_bar": {
+      "fundamentals": 83,
+      "value": 44,
+      "momentum": 28,
+      "stability": 50,
+      "risk": 27,
+      "consensus": 68,
+      "sentiment": 72
+    },
+    "score_breakdown": {
+      "value": 8.8,
+      "growth": 19.2,
+      "profitability": 10.0,
+      "momentum": 5.7,
+      "stability": 2.5,
+      "risk": 1.4,
+      "consensus": 6.9,
+      "sentiment": 3.6
+    },
+    "signals": [],
+    "levels": {
+      "pivot": 137.29,
+      "r1": 140.58,
+      "r2": 143.92,
+      "s1": 133.95,
+      "s2": 130.66
+    },
+    "technical_analysis": {
+      "candle_pattern": {
+        "pattern": "shooting_star",
+        "signal": "bearish",
+        "date": "2026-12-15",
+        "name_kr": "유성형",
+        "desc": "상승 추세에서 고점 반전 신호",
+        "name_en": "Shooting Star",
+        "desc_en": "Top reversal signal in uptrend"
+      },
+      "rsi": {
+        "value": 43.3,
+        "status": "bearish"
+      },
+      "volume": {
+        "pct_change": 1,
+        "status": "above_avg"
+      }
+    },
+    "consensus": {
+      "target_price": {
+        "low": 135.0,
+        "mean": 174.56522,
+        "high": 200.0
+      },
+      "recommendation": {
+        "score": 3.8,
+        "status": "Buy",
+        "yahoo_mean": 2.19231,
+        "key": "buy"
+      },
+      "financial_health": {
+        "per": 21.75,
+        "pbr": 5.85,
+        "revenue_growth": 19.2,
+        "eps_growth": 63.7,
+        "roe": 28.9,
+        "operating_margin": 18.4,
+        "debt_ratio": 65.8,
+        "current_ratio": 2.51
+      },
+      "last_updated": "2026-12-04 22:20:26"
+    },
+    "financial_health": {
+      "per": 21.75,
+      "pbr": 5.85,
+      "revenue_growth": 19.2,
+      "eps_growth": 63.7,
+      "roe": 28.9,
+      "operating_margin": 18.4,
+      "debt_ratio": 65.8,
+      "current_ratio": 2.51
+    },
+    "calendar": {
+      "next_earnings": "2027-02-17",
+      "last_earnings_date": "2026-11-04",
+      "last_eps_est": 1.59,
+      "last_eps_act": 1.99,
+      "last_surprise": 25.35
+    },
+    "related_peers": [
+      {
+        "ticker": "ABBV",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "WST",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "HUM",
+        "change_pct": 0.0
+      }
+    ],
+    "sector_rank": 10,
+    "similar_score_peers": [
+      {
         "ticker": "KIM",
         "change_pct": 0.0
       },
@@ -9748,7 +9748,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "KEY",
+        "ticker": "NTRS",
         "change_pct": 0.0
       }
     ]
@@ -9866,11 +9866,11 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "PODD",
+        "ticker": "KEY",
         "change_pct": 0.0
       },
       {
-        "ticker": "NTRS",
+        "ticker": "PODD",
         "change_pct": 0.0
       }
     ]
@@ -9991,11 +9991,11 @@
     "sector_rank": 11,
     "similar_score_peers": [
       {
-        "ticker": "PODD",
+        "ticker": "KEY",
         "change_pct": 0.0
       },
       {
-        "ticker": "KEY",
+        "ticker": "NTRS",
         "change_pct": 0.0
       },
       {
@@ -10120,11 +10120,11 @@
     "sector_rank": 14,
     "similar_score_peers": [
       {
-        "ticker": "KEY",
+        "ticker": "NTRS",
         "change_pct": 0.0
       },
       {
-        "ticker": "NTRS",
+        "ticker": "PODD",
         "change_pct": 0.0
       },
       {
@@ -10249,7 +10249,7 @@
     "sector_rank": 15,
     "similar_score_peers": [
       {
-        "ticker": "NTRS",
+        "ticker": "PODD",
         "change_pct": 0.0
       },
       {
@@ -14126,7 +14126,7 @@
       "momentum": 11.5,
       "stability": 1.3,
       "risk": 3.0,
-      "consensus": 6.6,
+      "consensus": 6.5,
       "sentiment": 0.2
     },
     "signals": [],
@@ -17184,131 +17184,6 @@
     ]
   },
   {
-    "ticker": "DECK",
-    "name": "데커스 아웃도어",
-    "name_en": "Deckers Outdoor",
-    "exchange": "NYSE",
-    "sector": "임의소비재",
-    "current_price": 76.06,
-    "change_pct": 0.0,
-    "market_cap": 9744038912,
-    "final_score": 54.8,
-    "rank": 133,
-    "rank_change": 31,
-    "tier": 3,
-    "stats_bar": {
-      "fundamentals": 53,
-      "value": 77,
-      "momentum": 27,
-      "stability": 72,
-      "risk": 29,
-      "consensus": 69,
-      "sentiment": 59
-    },
-    "score_breakdown": {
-      "value": 15.5,
-      "growth": 8.5,
-      "profitability": 10.3,
-      "momentum": 5.4,
-      "stability": 3.6,
-      "risk": 1.5,
-      "consensus": 7.0,
-      "sentiment": 3.0
-    },
-    "signals": [],
-    "levels": {
-      "pivot": 76.29,
-      "r1": 77.21,
-      "r2": 78.36,
-      "s1": 75.14,
-      "s2": 74.22
-    },
-    "technical_analysis": {
-      "candle_pattern": {
-        "pattern": "hammer",
-        "signal": "bullish",
-        "date": "2026-12-15",
-        "name_kr": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호",
-        "name_en": "Hammer",
-        "desc_en": "Bottom reversal signal in downtrend"
-      },
-      "rsi": {
-        "value": 31.1,
-        "status": "bearish"
-      },
-      "volume": {
-        "pct_change": -23,
-        "status": "below_avg"
-      }
-    },
-    "consensus": {
-      "target_price": {
-        "low": 70.0,
-        "mean": 96.98261,
-        "high": 137.0
-      },
-      "recommendation": null,
-      "financial_health": {
-        "per": 10.64,
-        "pbr": 4.62,
-        "revenue_growth": 3.5,
-        "eps_growth": 27.0,
-        "roe": 44.3,
-        "operating_margin": 23.6,
-        "debt_ratio": 23.2,
-        "current_ratio": 2.72
-      },
-      "last_updated": "2026-12-04 22:11:33"
-    },
-    "financial_health": {
-      "per": 10.64,
-      "pbr": 4.62,
-      "revenue_growth": 3.5,
-      "eps_growth": 27.0,
-      "roe": 44.3,
-      "operating_margin": 23.6,
-      "debt_ratio": 23.2,
-      "current_ratio": 2.72
-    },
-    "calendar": {
-      "next_earnings": "2027-01-28",
-      "last_earnings_date": "2026-10-22",
-      "last_eps_est": 1.79,
-      "last_eps_act": 2.31,
-      "last_surprise": 28.71
-    },
-    "related_peers": [
-      {
-        "ticker": "HAS",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "WSM",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "BBY",
-        "change_pct": 0.0
-      }
-    ],
-    "sector_rank": 10,
-    "similar_score_peers": [
-      {
-        "ticker": "AMAT",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "AFL",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "MDT",
-        "change_pct": 0.0
-      }
-    ]
-  },
-  {
     "ticker": "IRM",
     "name": "아이언 마운틴",
     "name_en": "Iron Mountain",
@@ -17318,8 +17193,8 @@
     "change_pct": 0.0,
     "market_cap": 31445293056,
     "final_score": 54.7,
-    "rank": 134,
-    "rank_change": -15,
+    "rank": 133,
+    "rank_change": -14,
     "tier": 3,
     "stats_bar": {
       "fundamentals": 58,
@@ -17422,6 +17297,131 @@
     "sector_rank": 6,
     "similar_score_peers": [
       {
+        "ticker": "AMAT",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "AFL",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "MDT",
+        "change_pct": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "DECK",
+    "name": "데커스 아웃도어",
+    "name_en": "Deckers Outdoor",
+    "exchange": "NYSE",
+    "sector": "임의소비재",
+    "current_price": 76.06,
+    "change_pct": 0.0,
+    "market_cap": 9744038912,
+    "final_score": 54.7,
+    "rank": 134,
+    "rank_change": 30,
+    "tier": 3,
+    "stats_bar": {
+      "fundamentals": 53,
+      "value": 77,
+      "momentum": 27,
+      "stability": 72,
+      "risk": 29,
+      "consensus": 69,
+      "sentiment": 59
+    },
+    "score_breakdown": {
+      "value": 15.5,
+      "growth": 8.5,
+      "profitability": 10.3,
+      "momentum": 5.4,
+      "stability": 3.6,
+      "risk": 1.5,
+      "consensus": 7.0,
+      "sentiment": 3.0
+    },
+    "signals": [],
+    "levels": {
+      "pivot": 76.29,
+      "r1": 77.21,
+      "r2": 78.36,
+      "s1": 75.14,
+      "s2": 74.22
+    },
+    "technical_analysis": {
+      "candle_pattern": {
+        "pattern": "hammer",
+        "signal": "bullish",
+        "date": "2026-12-15",
+        "name_kr": "망치형",
+        "desc": "하락 추세에서 바닥 반전 신호",
+        "name_en": "Hammer",
+        "desc_en": "Bottom reversal signal in downtrend"
+      },
+      "rsi": {
+        "value": 31.1,
+        "status": "bearish"
+      },
+      "volume": {
+        "pct_change": -23,
+        "status": "below_avg"
+      }
+    },
+    "consensus": {
+      "target_price": {
+        "low": 70.0,
+        "mean": 96.98261,
+        "high": 137.0
+      },
+      "recommendation": null,
+      "financial_health": {
+        "per": 10.64,
+        "pbr": 4.62,
+        "revenue_growth": 3.5,
+        "eps_growth": 27.0,
+        "roe": 44.3,
+        "operating_margin": 23.6,
+        "debt_ratio": 23.2,
+        "current_ratio": 2.72
+      },
+      "last_updated": "2026-12-04 22:11:33"
+    },
+    "financial_health": {
+      "per": 10.64,
+      "pbr": 4.62,
+      "revenue_growth": 3.5,
+      "eps_growth": 27.0,
+      "roe": 44.3,
+      "operating_margin": 23.6,
+      "debt_ratio": 23.2,
+      "current_ratio": 2.72
+    },
+    "calendar": {
+      "next_earnings": "2027-01-28",
+      "last_earnings_date": "2026-10-22",
+      "last_eps_est": 1.79,
+      "last_eps_act": 2.31,
+      "last_surprise": 28.71
+    },
+    "related_peers": [
+      {
+        "ticker": "HAS",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "WSM",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "BBY",
+        "change_pct": 0.0
+      }
+    ],
+    "sector_rank": 10,
+    "similar_score_peers": [
+      {
         "ticker": "AFL",
         "change_pct": 0.0
       },
@@ -17430,7 +17430,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "DECK",
+        "ticker": "IRM",
         "change_pct": 0.0
       }
     ]
@@ -17557,7 +17557,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "IRM",
+        "ticker": "DECK",
         "change_pct": 0.0
       }
     ]
@@ -17682,7 +17682,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "DECK",
+        "ticker": "IRM",
         "change_pct": 0.0
       },
       {
@@ -17807,144 +17807,15 @@
     "sector_rank": 7,
     "similar_score_peers": [
       {
+        "ticker": "IRM",
+        "change_pct": 0.0
+      },
+      {
         "ticker": "DECK",
         "change_pct": 0.0
       },
       {
-        "ticker": "IRM",
-        "change_pct": 0.0
-      },
-      {
         "ticker": "FIS",
-        "change_pct": 0.0
-      }
-    ]
-  },
-  {
-    "ticker": "JPM",
-    "name": "제이피모건 체이스",
-    "name_en": "JPMorgan Chase",
-    "exchange": "NYSE",
-    "sector": "금융",
-    "current_price": 294.09,
-    "change_pct": 0.0,
-    "market_cap": 771215589376,
-    "final_score": 54.6,
-    "rank": 138,
-    "rank_change": 34,
-    "tier": 3,
-    "stats_bar": {
-      "fundamentals": 56,
-      "value": 34,
-      "momentum": 44,
-      "stability": 85,
-      "risk": 60,
-      "consensus": 68,
-      "sentiment": 98
-    },
-    "score_breakdown": {
-      "value": 6.8,
-      "growth": 9.4,
-      "profitability": 10.4,
-      "momentum": 8.9,
-      "stability": 4.3,
-      "risk": 3.0,
-      "consensus": 6.9,
-      "sentiment": 4.9
-    },
-    "signals": [
-      "RSI_Oversold"
-    ],
-    "levels": {
-      "pivot": 297.23,
-      "r1": 301.61,
-      "r2": 309.12,
-      "s1": 289.72,
-      "s2": 285.34
-    },
-    "technical_analysis": {
-      "candle_pattern": null,
-      "rsi": {
-        "value": 23.5,
-        "status": "oversold"
-      },
-      "volume": {
-        "pct_change": 91,
-        "status": "above_avg"
-      }
-    },
-    "consensus": {
-      "target_price": {
-        "low": 312.0,
-        "mean": 373.125,
-        "high": 425.0
-      },
-      "recommendation": {
-        "score": 4.0,
-        "status": "Buy",
-        "yahoo_mean": 2.0,
-        "key": "buy"
-      },
-      "financial_health": {
-        "per": 13.33,
-        "pbr": 2.4,
-        "revenue_growth": 10.2,
-        "eps_growth": 9.9,
-        "roe": 18.0,
-        "operating_margin": 44.8,
-        "debt_ratio": 0,
-        "current_ratio": 0
-      },
-      "last_updated": "2026-12-04 22:16:20"
-    },
-    "financial_health": {
-      "per": 13.33,
-      "pbr": 2.4,
-      "revenue_growth": 10.2,
-      "eps_growth": 9.9,
-      "roe": 18.0,
-      "operating_margin": 44.8,
-      "debt_ratio": 0,
-      "current_ratio": 0
-    },
-    "calendar": {
-      "next_earnings": "2027-01-14",
-      "last_earnings_date": "2026-10-13",
-      "last_eps_est": 5.94,
-      "last_eps_act": 5.75,
-      "last_surprise": -3.24,
-      "ex_dividend_date": "2026-10-06",
-      "dividend_payment_date": "2026-10-31",
-      "dividend_amount": 1.65,
-      "dividend_ttm": 6.15,
-      "dividend_yield": 2.06
-    },
-    "related_peers": [
-      {
-        "ticker": "CINF",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "ALL",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "TRV",
-        "change_pct": 0.0
-      }
-    ],
-    "sector_rank": 23,
-    "similar_score_peers": [
-      {
-        "ticker": "IRM",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "META",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "KDP",
         "change_pct": 0.0
       }
     ]
@@ -17959,8 +17830,8 @@
     "change_pct": 0.0,
     "market_cap": 166106644480,
     "final_score": 54.6,
-    "rank": 139,
-    "rank_change": 29,
+    "rank": 138,
+    "rank_change": 30,
     "tier": 3,
     "stats_bar": {
       "fundamentals": 79,
@@ -18063,6 +17934,135 @@
     "sector_rank": 5,
     "similar_score_peers": [
       {
+        "ticker": "DECK",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "META",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "KDP",
+        "change_pct": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "JPM",
+    "name": "제이피모건 체이스",
+    "name_en": "JPMorgan Chase",
+    "exchange": "NYSE",
+    "sector": "금융",
+    "current_price": 294.09,
+    "change_pct": 0.0,
+    "market_cap": 771215589376,
+    "final_score": 54.5,
+    "rank": 139,
+    "rank_change": 33,
+    "tier": 3,
+    "stats_bar": {
+      "fundamentals": 56,
+      "value": 34,
+      "momentum": 44,
+      "stability": 85,
+      "risk": 60,
+      "consensus": 68,
+      "sentiment": 98
+    },
+    "score_breakdown": {
+      "value": 6.8,
+      "growth": 9.4,
+      "profitability": 10.4,
+      "momentum": 8.9,
+      "stability": 4.3,
+      "risk": 3.0,
+      "consensus": 6.8,
+      "sentiment": 4.9
+    },
+    "signals": [
+      "RSI_Oversold"
+    ],
+    "levels": {
+      "pivot": 297.23,
+      "r1": 301.61,
+      "r2": 309.12,
+      "s1": 289.72,
+      "s2": 285.34
+    },
+    "technical_analysis": {
+      "candle_pattern": null,
+      "rsi": {
+        "value": 23.5,
+        "status": "oversold"
+      },
+      "volume": {
+        "pct_change": 91,
+        "status": "above_avg"
+      }
+    },
+    "consensus": {
+      "target_price": {
+        "low": 312.0,
+        "mean": 373.125,
+        "high": 425.0
+      },
+      "recommendation": {
+        "score": 4.0,
+        "status": "Buy",
+        "yahoo_mean": 2.0,
+        "key": "buy"
+      },
+      "financial_health": {
+        "per": 13.33,
+        "pbr": 2.4,
+        "revenue_growth": 10.2,
+        "eps_growth": 9.9,
+        "roe": 18.0,
+        "operating_margin": 44.8,
+        "debt_ratio": 0,
+        "current_ratio": 0
+      },
+      "last_updated": "2026-12-04 22:16:20"
+    },
+    "financial_health": {
+      "per": 13.33,
+      "pbr": 2.4,
+      "revenue_growth": 10.2,
+      "eps_growth": 9.9,
+      "roe": 18.0,
+      "operating_margin": 44.8,
+      "debt_ratio": 0,
+      "current_ratio": 0
+    },
+    "calendar": {
+      "next_earnings": "2027-01-14",
+      "last_earnings_date": "2026-10-13",
+      "last_eps_est": 5.94,
+      "last_eps_act": 5.75,
+      "last_surprise": -3.24,
+      "ex_dividend_date": "2026-10-06",
+      "dividend_payment_date": "2026-10-31",
+      "dividend_amount": 1.65,
+      "dividend_ttm": 6.15,
+      "dividend_yield": 2.06
+    },
+    "related_peers": [
+      {
+        "ticker": "CINF",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "ALL",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "TRV",
+        "change_pct": 0.0
+      }
+    ],
+    "sector_rank": 23,
+    "similar_score_peers": [
+      {
         "ticker": "META",
         "change_pct": 0.0
       },
@@ -18071,7 +18071,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "JPM",
+        "ticker": "NEE",
         "change_pct": 0.0
       }
     ]
@@ -18200,7 +18200,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "NEE",
+        "ticker": "JPM",
         "change_pct": 0.0
       }
     ],
@@ -18342,7 +18342,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "NEE",
+        "ticker": "JPM",
         "change_pct": 0.0
       }
     ]
@@ -18465,7 +18465,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "JPM",
+        "ticker": "NEE",
         "change_pct": 0.0
       },
       {
@@ -18596,11 +18596,11 @@
     "sector_rank": 21,
     "similar_score_peers": [
       {
-        "ticker": "JPM",
+        "ticker": "NEE",
         "change_pct": 0.0
       },
       {
-        "ticker": "NEE",
+        "ticker": "JPM",
         "change_pct": 0.0
       },
       {
@@ -18723,7 +18723,7 @@
     "sector_rank": 22,
     "similar_score_peers": [
       {
-        "ticker": "NEE",
+        "ticker": "JPM",
         "change_pct": 0.0
       },
       {
@@ -23295,7 +23295,7 @@
     "sector": "산업재",
     "current_price": 324.52,
     "change_pct": 0.0,
-    "market_cap": 17779040256,
+    "market_cap": 17773111296,
     "final_score": 53.0,
     "rank": 177,
     "rank_change": 34,
@@ -23700,7 +23700,7 @@
       "momentum": 7.0,
       "stability": 2.6,
       "risk": 3.8,
-      "consensus": 7.0,
+      "consensus": 6.9,
       "sentiment": 1.7
     },
     "signals": [],
@@ -26383,7 +26383,7 @@
       "momentum": 11.6,
       "stability": 2.9,
       "risk": 2.9,
-      "consensus": 6.8,
+      "consensus": 6.7,
       "sentiment": 1.5
     },
     "signals": [],
@@ -26744,7 +26744,7 @@
     "current_price": 175.89,
     "change_pct": 0.0,
     "market_cap": 428794216448,
-    "final_score": 52.0,
+    "final_score": 51.9,
     "rank": 204,
     "rank_change": -73,
     "tier": 3,
@@ -28384,6 +28384,133 @@
     ]
   },
   {
+    "ticker": "EBAY",
+    "name": "이베이",
+    "name_en": "eBay",
+    "exchange": "NASDAQ",
+    "sector": "임의소비재",
+    "current_price": 103.54,
+    "change_pct": 0.0,
+    "market_cap": 44018528256,
+    "final_score": 51.1,
+    "rank": 217,
+    "rank_change": -104,
+    "tier": 3,
+    "stats_bar": {
+      "fundamentals": 54,
+      "value": 24,
+      "momentum": 77,
+      "stability": 24,
+      "risk": 66,
+      "consensus": 61,
+      "sentiment": 19
+    },
+    "score_breakdown": {
+      "value": 4.8,
+      "growth": 8.0,
+      "profitability": 11.0,
+      "momentum": 15.5,
+      "stability": 1.2,
+      "risk": 3.3,
+      "consensus": 6.2,
+      "sentiment": 1.0
+    },
+    "signals": [],
+    "levels": {
+      "pivot": 103.68,
+      "r1": 105.52,
+      "r2": 107.5,
+      "s1": 101.7,
+      "s2": 99.86
+    },
+    "technical_analysis": {
+      "candle_pattern": null,
+      "rsi": {
+        "value": 30.7,
+        "status": "bearish"
+      },
+      "volume": {
+        "pct_change": 17,
+        "status": "above_avg"
+      }
+    },
+    "consensus": {
+      "target_price": {
+        "low": 75.0,
+        "mean": 127.25926,
+        "high": 153.0
+      },
+      "recommendation": {
+        "score": 3.5,
+        "status": "Buy",
+        "yahoo_mean": 2.46875,
+        "key": "buy"
+      },
+      "financial_health": {
+        "per": 23.58,
+        "pbr": 10.77,
+        "revenue_growth": 13.7,
+        "eps_growth": -18.1,
+        "roe": 46.0,
+        "operating_margin": 21.6,
+        "debt_ratio": 163.4,
+        "current_ratio": 0.78
+      },
+      "last_updated": "2026-12-04 22:12:14"
+    },
+    "financial_health": {
+      "per": 23.58,
+      "pbr": 10.77,
+      "revenue_growth": 13.7,
+      "eps_growth": -18.1,
+      "roe": 46.0,
+      "operating_margin": 21.6,
+      "debt_ratio": 163.4,
+      "current_ratio": 0.78
+    },
+    "calendar": {
+      "next_earnings": "2027-02-24",
+      "last_earnings_date": "2026-10-28",
+      "last_eps_est": 1.42,
+      "last_eps_act": 1.51,
+      "last_surprise": 6.6,
+      "ex_dividend_date": "2026-12-04",
+      "dividend_payment_date": "2026-12-18",
+      "dividend_amount": 0.31,
+      "dividend_ttm": 0.9299999999999999,
+      "dividend_yield": 1.15
+    },
+    "related_peers": [
+      {
+        "ticker": "HAS",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "WSM",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "BBY",
+        "change_pct": 0.0
+      }
+    ],
+    "sector_rank": 21,
+    "similar_score_peers": [
+      {
+        "ticker": "BALL",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "ROP",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "IQV",
+        "change_pct": 0.0
+      }
+    ]
+  },
+  {
     "ticker": "NTAP",
     "name": "넷앱",
     "name_en": "NetApp",
@@ -28393,8 +28520,8 @@
     "change_pct": 0.0,
     "market_cap": 33165463552,
     "final_score": 51.1,
-    "rank": 217,
-    "rank_change": -94,
+    "rank": 218,
+    "rank_change": -95,
     "tier": 3,
     "stats_bar": {
       "fundamentals": 51,
@@ -28503,133 +28630,6 @@
       }
     ],
     "sector_rank": 44,
-    "similar_score_peers": [
-      {
-        "ticker": "BALL",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "ROP",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "IQV",
-        "change_pct": 0.0
-      }
-    ]
-  },
-  {
-    "ticker": "EBAY",
-    "name": "이베이",
-    "name_en": "eBay",
-    "exchange": "NASDAQ",
-    "sector": "임의소비재",
-    "current_price": 103.54,
-    "change_pct": 0.0,
-    "market_cap": 44018528256,
-    "final_score": 51.1,
-    "rank": 218,
-    "rank_change": -105,
-    "tier": 3,
-    "stats_bar": {
-      "fundamentals": 54,
-      "value": 24,
-      "momentum": 77,
-      "stability": 24,
-      "risk": 66,
-      "consensus": 61,
-      "sentiment": 19
-    },
-    "score_breakdown": {
-      "value": 4.8,
-      "growth": 8.0,
-      "profitability": 11.0,
-      "momentum": 15.5,
-      "stability": 1.2,
-      "risk": 3.3,
-      "consensus": 6.2,
-      "sentiment": 1.0
-    },
-    "signals": [],
-    "levels": {
-      "pivot": 103.68,
-      "r1": 105.52,
-      "r2": 107.5,
-      "s1": 101.7,
-      "s2": 99.86
-    },
-    "technical_analysis": {
-      "candle_pattern": null,
-      "rsi": {
-        "value": 30.7,
-        "status": "bearish"
-      },
-      "volume": {
-        "pct_change": 17,
-        "status": "above_avg"
-      }
-    },
-    "consensus": {
-      "target_price": {
-        "low": 75.0,
-        "mean": 127.25926,
-        "high": 153.0
-      },
-      "recommendation": {
-        "score": 3.5,
-        "status": "Buy",
-        "yahoo_mean": 2.46875,
-        "key": "buy"
-      },
-      "financial_health": {
-        "per": 23.58,
-        "pbr": 10.77,
-        "revenue_growth": 13.7,
-        "eps_growth": -18.1,
-        "roe": 46.0,
-        "operating_margin": 21.6,
-        "debt_ratio": 163.4,
-        "current_ratio": 0.78
-      },
-      "last_updated": "2026-12-04 22:12:14"
-    },
-    "financial_health": {
-      "per": 23.58,
-      "pbr": 10.77,
-      "revenue_growth": 13.7,
-      "eps_growth": -18.1,
-      "roe": 46.0,
-      "operating_margin": 21.6,
-      "debt_ratio": 163.4,
-      "current_ratio": 0.78
-    },
-    "calendar": {
-      "next_earnings": "2027-02-24",
-      "last_earnings_date": "2026-10-28",
-      "last_eps_est": 1.42,
-      "last_eps_act": 1.51,
-      "last_surprise": 6.6,
-      "ex_dividend_date": "2026-12-04",
-      "dividend_payment_date": "2026-12-18",
-      "dividend_amount": 0.31,
-      "dividend_ttm": 0.9299999999999999,
-      "dividend_yield": 1.15
-    },
-    "related_peers": [
-      {
-        "ticker": "HAS",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "WSM",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "BBY",
-        "change_pct": 0.0
-      }
-    ],
-    "sector_rank": 21,
     "similar_score_peers": [
       {
         "ticker": "ROP",
@@ -29170,7 +29170,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "NTAP",
+        "ticker": "EBAY",
         "change_pct": 0.0
       }
     ]
@@ -29297,7 +29297,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "EBAY",
+        "ticker": "NTAP",
         "change_pct": 0.0
       }
     ]
@@ -29415,7 +29415,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "NTAP",
+        "ticker": "EBAY",
         "change_pct": 0.0
       },
       {
@@ -29540,11 +29540,11 @@
     "sector_rank": 6,
     "similar_score_peers": [
       {
-        "ticker": "NTAP",
+        "ticker": "EBAY",
         "change_pct": 0.0
       },
       {
-        "ticker": "EBAY",
+        "ticker": "NTAP",
         "change_pct": 0.0
       },
       {
@@ -29664,7 +29664,7 @@
     "sector_rank": 40,
     "similar_score_peers": [
       {
-        "ticker": "EBAY",
+        "ticker": "NTAP",
         "change_pct": 0.0
       },
       {
@@ -30746,7 +30746,7 @@
       "momentum": 6.9,
       "stability": 2.2,
       "risk": 0.9,
-      "consensus": 6.5,
+      "consensus": 6.4,
       "sentiment": 2.8
     },
     "signals": [
@@ -31251,7 +31251,7 @@
       "momentum": 45,
       "stability": 75,
       "risk": 70,
-      "consensus": 64,
+      "consensus": 63,
       "sentiment": 26
     },
     "score_breakdown": {
@@ -32023,7 +32023,7 @@
       "momentum": 5.8,
       "stability": 3.4,
       "risk": 2.5,
-      "consensus": 6.7,
+      "consensus": 6.6,
       "sentiment": 2.2
     },
     "signals": [],
@@ -39565,133 +39565,6 @@
     ]
   },
   {
-    "ticker": "LHX",
-    "name": "L3해리스 테크놀로지스",
-    "name_en": "L3Harris Technologies",
-    "exchange": "NYSE",
-    "sector": "산업재",
-    "current_price": 266.07,
-    "change_pct": 0.0,
-    "market_cap": 48819970048,
-    "final_score": 47.4,
-    "rank": 297,
-    "rank_change": 51,
-    "tier": 4,
-    "stats_bar": {
-      "fundamentals": 38,
-      "value": 63,
-      "momentum": 32,
-      "stability": 68,
-      "risk": 63,
-      "consensus": 65,
-      "sentiment": 34
-    },
-    "score_breakdown": {
-      "value": 12.7,
-      "growth": 10.0,
-      "profitability": 3.3,
-      "momentum": 6.4,
-      "stability": 3.4,
-      "risk": 3.2,
-      "consensus": 6.5,
-      "sentiment": 1.7
-    },
-    "signals": [],
-    "levels": {
-      "pivot": 266.04,
-      "r1": 268.49,
-      "r2": 270.91,
-      "s1": 263.62,
-      "s2": 261.17
-    },
-    "technical_analysis": {
-      "candle_pattern": null,
-      "rsi": {
-        "value": 64.7,
-        "status": "bullish"
-      },
-      "volume": {
-        "pct_change": 6,
-        "status": "above_avg"
-      }
-    },
-    "consensus": {
-      "target_price": {
-        "low": 252.0,
-        "mean": 332.86365,
-        "high": 402.0
-      },
-      "recommendation": {
-        "score": 4.1,
-        "status": "Buy",
-        "yahoo_mean": 1.875,
-        "key": "buy"
-      },
-      "financial_health": {
-        "per": 25.15,
-        "pbr": 2.48,
-        "revenue_growth": 7.1,
-        "eps_growth": 33.3,
-        "roe": 10.0,
-        "operating_margin": 13.3,
-        "debt_ratio": 51.8,
-        "current_ratio": 1.2
-      },
-      "last_updated": "2026-12-04 22:16:55"
-    },
-    "financial_health": {
-      "per": 25.15,
-      "pbr": 2.48,
-      "revenue_growth": 7.1,
-      "eps_growth": 33.3,
-      "roe": 10.0,
-      "operating_margin": 13.3,
-      "debt_ratio": 51.8,
-      "current_ratio": 1.2
-    },
-    "calendar": {
-      "next_earnings": "2027-01-28",
-      "last_earnings_date": "2026-10-29",
-      "last_eps_est": 2.95,
-      "last_eps_act": 3.28,
-      "last_surprise": 11.37,
-      "ex_dividend_date": "2026-12-04",
-      "dividend_payment_date": "2026-12-18",
-      "dividend_amount": 1.25,
-      "dividend_ttm": 3.75,
-      "dividend_yield": 1.85
-    },
-    "related_peers": [
-      {
-        "ticker": "SWK",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "MAS",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "CSX",
-        "change_pct": 0.0
-      }
-    ],
-    "sector_rank": 50,
-    "similar_score_peers": [
-      {
-        "ticker": "APD",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "AOS",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "MCK",
-        "change_pct": 0.0
-      }
-    ]
-  },
-  {
     "ticker": "ADP",
     "name": "오토매틱 데이터 프로세싱",
     "name_en": "ADP",
@@ -39701,8 +39574,8 @@
     "change_pct": 0.0,
     "market_cap": 118708101120,
     "final_score": 47.4,
-    "rank": 298,
-    "rank_change": 24,
+    "rank": 297,
+    "rank_change": 25,
     "tier": 4,
     "stats_bar": {
       "fundamentals": 41,
@@ -39813,15 +39686,15 @@
     "sector_rank": 55,
     "similar_score_peers": [
       {
+        "ticker": "APD",
+        "change_pct": 0.0
+      },
+      {
         "ticker": "AOS",
         "change_pct": 0.0
       },
       {
-        "ticker": "DG",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "ITW",
+        "ticker": "MCK",
         "change_pct": 0.0
       }
     ]
@@ -39836,8 +39709,8 @@
     "change_pct": 0.0,
     "market_cap": 198111789056,
     "final_score": 47.4,
-    "rank": 299,
-    "rank_change": -30,
+    "rank": 298,
+    "rank_change": -29,
     "tier": 4,
     "stats_bar": {
       "fundamentals": 46,
@@ -39938,6 +39811,133 @@
       }
     ],
     "sector_rank": 12,
+    "similar_score_peers": [
+      {
+        "ticker": "AOS",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "DG",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "ITW",
+        "change_pct": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "LHX",
+    "name": "L3해리스 테크놀로지스",
+    "name_en": "L3Harris Technologies",
+    "exchange": "NYSE",
+    "sector": "산업재",
+    "current_price": 266.07,
+    "change_pct": 0.0,
+    "market_cap": 48819970048,
+    "final_score": 47.4,
+    "rank": 299,
+    "rank_change": 49,
+    "tier": 4,
+    "stats_bar": {
+      "fundamentals": 38,
+      "value": 63,
+      "momentum": 32,
+      "stability": 68,
+      "risk": 63,
+      "consensus": 65,
+      "sentiment": 34
+    },
+    "score_breakdown": {
+      "value": 12.7,
+      "growth": 10.0,
+      "profitability": 3.3,
+      "momentum": 6.4,
+      "stability": 3.4,
+      "risk": 3.2,
+      "consensus": 6.5,
+      "sentiment": 1.7
+    },
+    "signals": [],
+    "levels": {
+      "pivot": 266.04,
+      "r1": 268.49,
+      "r2": 270.91,
+      "s1": 263.62,
+      "s2": 261.17
+    },
+    "technical_analysis": {
+      "candle_pattern": null,
+      "rsi": {
+        "value": 64.7,
+        "status": "bullish"
+      },
+      "volume": {
+        "pct_change": 6,
+        "status": "above_avg"
+      }
+    },
+    "consensus": {
+      "target_price": {
+        "low": 252.0,
+        "mean": 332.86365,
+        "high": 402.0
+      },
+      "recommendation": {
+        "score": 4.1,
+        "status": "Buy",
+        "yahoo_mean": 1.875,
+        "key": "buy"
+      },
+      "financial_health": {
+        "per": 25.15,
+        "pbr": 2.48,
+        "revenue_growth": 7.1,
+        "eps_growth": 33.3,
+        "roe": 10.0,
+        "operating_margin": 13.3,
+        "debt_ratio": 51.8,
+        "current_ratio": 1.2
+      },
+      "last_updated": "2026-12-04 22:16:55"
+    },
+    "financial_health": {
+      "per": 25.15,
+      "pbr": 2.48,
+      "revenue_growth": 7.1,
+      "eps_growth": 33.3,
+      "roe": 10.0,
+      "operating_margin": 13.3,
+      "debt_ratio": 51.8,
+      "current_ratio": 1.2
+    },
+    "calendar": {
+      "next_earnings": "2027-01-28",
+      "last_earnings_date": "2026-10-29",
+      "last_eps_est": 2.95,
+      "last_eps_act": 3.28,
+      "last_surprise": 11.37,
+      "ex_dividend_date": "2026-12-04",
+      "dividend_payment_date": "2026-12-18",
+      "dividend_amount": 1.25,
+      "dividend_ttm": 3.75,
+      "dividend_yield": 1.85
+    },
+    "related_peers": [
+      {
+        "ticker": "SWK",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "MAS",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "CSX",
+        "change_pct": 0.0
+      }
+    ],
+    "sector_rank": 50,
     "similar_score_peers": [
       {
         "ticker": "DG",
@@ -41356,7 +41356,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "LHX",
+        "ticker": "ADP",
         "change_pct": 0.0
       }
     ]
@@ -41473,7 +41473,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "ADP",
+        "ticker": "VZ",
         "change_pct": 0.0
       }
     ]
@@ -41596,11 +41596,11 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "LHX",
+        "ticker": "ADP",
         "change_pct": 0.0
       },
       {
-        "ticker": "VZ",
+        "ticker": "LHX",
         "change_pct": 0.0
       }
     ]
@@ -41727,11 +41727,11 @@
     "sector_rank": 11,
     "similar_score_peers": [
       {
-        "ticker": "LHX",
+        "ticker": "ADP",
         "change_pct": 0.0
       },
       {
-        "ticker": "ADP",
+        "ticker": "VZ",
         "change_pct": 0.0
       },
       {
@@ -41857,11 +41857,11 @@
     "sector_rank": 55,
     "similar_score_peers": [
       {
-        "ticker": "ADP",
+        "ticker": "VZ",
         "change_pct": 0.0
       },
       {
-        "ticker": "VZ",
+        "ticker": "LHX",
         "change_pct": 0.0
       },
       {
@@ -41985,7 +41985,7 @@
     "sector_rank": 48,
     "similar_score_peers": [
       {
-        "ticker": "VZ",
+        "ticker": "LHX",
         "change_pct": 0.0
       },
       {
@@ -47459,6 +47459,133 @@
     ]
   },
   {
+    "ticker": "HUBB",
+    "name": "허벨",
+    "name_en": "Hubbell",
+    "exchange": "NYSE",
+    "sector": "산업재",
+    "current_price": 411.92,
+    "change_pct": -2.79,
+    "market_cap": 21763809280,
+    "final_score": 44.5,
+    "rank": 357,
+    "rank_change": -7,
+    "tier": 4,
+    "stats_bar": {
+      "fundamentals": 53,
+      "value": 51,
+      "momentum": 26,
+      "stability": 20,
+      "risk": 37,
+      "consensus": 69,
+      "sentiment": 4
+    },
+    "score_breakdown": {
+      "value": 10.3,
+      "growth": 9.6,
+      "profitability": 9.1,
+      "momentum": 5.3,
+      "stability": 1.0,
+      "risk": 1.9,
+      "consensus": 7.0,
+      "sentiment": 0.2
+    },
+    "signals": [],
+    "levels": {
+      "pivot": 427.87,
+      "r1": 432.27,
+      "r2": 440.78,
+      "s1": 419.36,
+      "s2": 414.96
+    },
+    "technical_analysis": {
+      "candle_pattern": null,
+      "rsi": {
+        "value": 45.7,
+        "status": "bearish"
+      },
+      "volume": {
+        "pct_change": -10,
+        "status": "below_avg"
+      }
+    },
+    "consensus": {
+      "target_price": {
+        "low": 470.0,
+        "mean": 526.61536,
+        "high": 600.0
+      },
+      "recommendation": {
+        "score": 4.0,
+        "status": "Buy",
+        "yahoo_mean": 2.0,
+        "key": "buy"
+      },
+      "financial_health": {
+        "per": 25.97,
+        "pbr": 5.7,
+        "revenue_growth": 24.6,
+        "eps_growth": 3.6,
+        "roe": 23.4,
+        "operating_margin": 20.1,
+        "debt_ratio": 128.9,
+        "current_ratio": 1.53
+      },
+      "last_updated": "2026-12-04 22:15:18"
+    },
+    "financial_health": {
+      "per": 25.97,
+      "pbr": 5.7,
+      "revenue_growth": 24.6,
+      "eps_growth": 3.6,
+      "roe": 23.4,
+      "operating_margin": 20.1,
+      "debt_ratio": 128.9,
+      "current_ratio": 1.53
+    },
+    "calendar": {
+      "next_earnings": "2027-02-02",
+      "last_earnings_date": "2026-10-27",
+      "last_eps_est": 5.75,
+      "last_eps_act": 5.91,
+      "last_surprise": 2.73,
+      "ex_dividend_date": "2026-11-30",
+      "dividend_payment_date": "2026-12-15",
+      "dividend_amount": 1.52,
+      "dividend_ttm": 5.779999999999999,
+      "dividend_yield": 1.34
+    },
+    "related_peers": [
+      {
+        "ticker": "SWK",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "MAS",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "CSX",
+        "change_pct": 0.0
+      }
+    ],
+    "sector_rank": 58,
+    "similar_score_peers": [
+      {
+        "ticker": "ECHO",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "PFG",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "MRSH",
+        "change_pct": 0.0
+      }
+    ]
+  },
+  {
     "ticker": "HOOD",
     "name": "로빈후드 마켓",
     "name_en": "Robinhood",
@@ -47468,8 +47595,8 @@
     "change_pct": 0.0,
     "market_cap": 57568407552,
     "final_score": 44.4,
-    "rank": 357,
-    "rank_change": -64,
+    "rank": 358,
+    "rank_change": -65,
     "tier": 4,
     "stats_bar": {
       "fundamentals": 86,
@@ -47567,15 +47694,15 @@
     "sector_rank": 55,
     "similar_score_peers": [
       {
-        "ticker": "ECHO",
-        "change_pct": 0.0
-      },
-      {
         "ticker": "PFG",
         "change_pct": 0.0
       },
       {
-        "ticker": "MRSH",
+        "ticker": "TMUS",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "TJX",
         "change_pct": 0.0
       }
     ]
@@ -47590,8 +47717,8 @@
     "change_pct": 0.0,
     "market_cap": 10901407744,
     "final_score": 44.4,
-    "rank": 358,
-    "rank_change": -22,
+    "rank": 359,
+    "rank_change": -23,
     "tier": 4,
     "stats_bar": {
       "fundamentals": 42,
@@ -47701,15 +47828,15 @@
     "sector_rank": 50,
     "similar_score_peers": [
       {
-        "ticker": "PFG",
-        "change_pct": 0.0
-      },
-      {
         "ticker": "TMUS",
         "change_pct": 0.0
       },
       {
-        "ticker": "TJX",
+        "ticker": "MRSH",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "ECL",
         "change_pct": 0.0
       }
     ]
@@ -47724,8 +47851,8 @@
     "change_pct": 0.0,
     "market_cap": 18945327104,
     "final_score": 44.3,
-    "rank": 359,
-    "rank_change": -14,
+    "rank": 360,
+    "rank_change": -15,
     "tier": 4,
     "stats_bar": {
       "fundamentals": 36,
@@ -47828,15 +47955,15 @@
     "sector_rank": 21,
     "similar_score_peers": [
       {
-        "ticker": "TMUS",
-        "change_pct": 0.0
-      },
-      {
         "ticker": "MRSH",
         "change_pct": 0.0
       },
       {
-        "ticker": "ECL",
+        "ticker": "TJX",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "CRH",
         "change_pct": 0.0
       }
     ]
@@ -47851,8 +47978,8 @@
     "change_pct": 0.0,
     "market_cap": 14183573504,
     "final_score": 44.3,
-    "rank": 360,
-    "rank_change": -21,
+    "rank": 361,
+    "rank_change": -22,
     "tier": 4,
     "stats_bar": {
       "fundamentals": 41,
@@ -47955,15 +48082,15 @@
     "sector_rank": 22,
     "similar_score_peers": [
       {
-        "ticker": "MRSH",
-        "change_pct": 0.0
-      },
-      {
         "ticker": "TJX",
         "change_pct": 0.0
       },
       {
-        "ticker": "CRH",
+        "ticker": "ECL",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "NOC",
         "change_pct": 0.0
       }
     ]
@@ -47978,8 +48105,8 @@
     "change_pct": 0.0,
     "market_cap": 12917785600,
     "final_score": 44.2,
-    "rank": 361,
-    "rank_change": -87,
+    "rank": 362,
+    "rank_change": -88,
     "tier": 4,
     "stats_bar": {
       "fundamentals": 49,
@@ -48082,15 +48209,15 @@
     "sector_rank": 25,
     "similar_score_peers": [
       {
-        "ticker": "TJX",
-        "change_pct": 0.0
-      },
-      {
         "ticker": "ECL",
         "change_pct": 0.0
       },
       {
-        "ticker": "NOC",
+        "ticker": "CRH",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "CRL",
         "change_pct": 0.0
       }
     ]
@@ -48105,8 +48232,8 @@
     "change_pct": 0.0,
     "market_cap": 13414907904,
     "final_score": 44.1,
-    "rank": 362,
-    "rank_change": -38,
+    "rank": 363,
+    "rank_change": -39,
     "tier": 4,
     "stats_bar": {
       "fundamentals": 30,
@@ -48209,15 +48336,15 @@
     "sector_rank": 26,
     "similar_score_peers": [
       {
-        "ticker": "ECL",
-        "change_pct": 0.0
-      },
-      {
         "ticker": "CRH",
         "change_pct": 0.0
       },
       {
-        "ticker": "CRL",
+        "ticker": "NOC",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "SPGI",
         "change_pct": 0.0
       }
     ]
@@ -48232,8 +48359,8 @@
     "change_pct": 0.0,
     "market_cap": 80987570176,
     "final_score": 44.1,
-    "rank": 363,
-    "rank_change": 6,
+    "rank": 364,
+    "rank_change": 5,
     "tier": 4,
     "stats_bar": {
       "fundamentals": 58,
@@ -48334,133 +48461,6 @@
       }
     ],
     "sector_rank": 14,
-    "similar_score_peers": [
-      {
-        "ticker": "CRH",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "NOC",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "SPGI",
-        "change_pct": 0.0
-      }
-    ]
-  },
-  {
-    "ticker": "HUBB",
-    "name": "허벨",
-    "name_en": "Hubbell",
-    "exchange": "NYSE",
-    "sector": "산업재",
-    "current_price": 423.76,
-    "change_pct": 0.0,
-    "market_cap": 21763809280,
-    "final_score": 43.9,
-    "rank": 364,
-    "rank_change": -14,
-    "tier": 4,
-    "stats_bar": {
-      "fundamentals": 53,
-      "value": 51,
-      "momentum": 26,
-      "stability": 20,
-      "risk": 39,
-      "consensus": 63,
-      "sentiment": 4
-    },
-    "score_breakdown": {
-      "value": 10.3,
-      "growth": 9.6,
-      "profitability": 9.1,
-      "momentum": 5.3,
-      "stability": 1.0,
-      "risk": 2.0,
-      "consensus": 6.3,
-      "sentiment": 0.2
-    },
-    "signals": [],
-    "levels": {
-      "pivot": 427.87,
-      "r1": 432.27,
-      "r2": 440.78,
-      "s1": 419.36,
-      "s2": 414.96
-    },
-    "technical_analysis": {
-      "candle_pattern": null,
-      "rsi": {
-        "value": 50.8,
-        "status": "bullish"
-      },
-      "volume": {
-        "pct_change": -10,
-        "status": "below_avg"
-      }
-    },
-    "consensus": {
-      "target_price": {
-        "low": 470.0,
-        "mean": 526.61536,
-        "high": 600.0
-      },
-      "recommendation": {
-        "score": 4.0,
-        "status": "Buy",
-        "yahoo_mean": 2.0,
-        "key": "buy"
-      },
-      "financial_health": {
-        "per": 25.97,
-        "pbr": 5.7,
-        "revenue_growth": 24.6,
-        "eps_growth": 3.6,
-        "roe": 23.4,
-        "operating_margin": 20.1,
-        "debt_ratio": 128.9,
-        "current_ratio": 1.53
-      },
-      "last_updated": "2026-12-04 22:15:18"
-    },
-    "financial_health": {
-      "per": 25.97,
-      "pbr": 5.7,
-      "revenue_growth": 24.6,
-      "eps_growth": 3.6,
-      "roe": 23.4,
-      "operating_margin": 20.1,
-      "debt_ratio": 128.9,
-      "current_ratio": 1.53
-    },
-    "calendar": {
-      "next_earnings": "2027-02-02",
-      "last_earnings_date": "2026-10-27",
-      "last_eps_est": 5.75,
-      "last_eps_act": 5.91,
-      "last_surprise": 2.73,
-      "ex_dividend_date": "2026-11-30",
-      "dividend_payment_date": "2026-12-15",
-      "dividend_amount": 1.52,
-      "dividend_ttm": 5.779999999999999,
-      "dividend_yield": 1.34
-    },
-    "related_peers": [
-      {
-        "ticker": "SWK",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "MAS",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "CSX",
-        "change_pct": 0.0
-      }
-    ],
-    "sector_rank": 58,
     "similar_score_peers": [
       {
         "ticker": "NOC",
@@ -49241,6 +49241,123 @@
         "change_pct": 0.0
       },
       {
+        "ticker": "HUBB",
+        "change_pct": -2.79
+      }
+    ]
+  },
+  {
+    "ticker": "FTNT",
+    "name": "포티넷",
+    "name_en": "Fortinet",
+    "exchange": "NASDAQ",
+    "sector": "기술",
+    "current_price": 168.37,
+    "change_pct": 0.0,
+    "market_cap": 126076198912,
+    "final_score": 43.4,
+    "rank": 371,
+    "rank_change": -66,
+    "tier": 4,
+    "stats_bar": {
+      "fundamentals": 65,
+      "value": 18,
+      "momentum": 52,
+      "stability": 70,
+      "risk": 27,
+      "consensus": 0,
+      "sentiment": 28
+    },
+    "score_breakdown": {
+      "value": 3.6,
+      "growth": 9.8,
+      "profitability": 13.0,
+      "momentum": 10.5,
+      "stability": 3.5,
+      "risk": 1.4,
+      "consensus": 0.0,
+      "sentiment": 1.4
+    },
+    "signals": [],
+    "levels": {
+      "pivot": 171.48,
+      "r1": 174.62,
+      "r2": 180.87,
+      "s1": 165.23,
+      "s2": 162.09
+    },
+    "technical_analysis": {
+      "candle_pattern": null,
+      "rsi": {
+        "value": 69.6,
+        "status": "bullish"
+      },
+      "volume": {
+        "pct_change": -13,
+        "status": "below_avg"
+      }
+    },
+    "consensus": {
+      "target_price": {
+        "low": 110.0,
+        "mean": 145.03432,
+        "high": 199.0
+      },
+      "recommendation": null,
+      "financial_health": {
+        "per": 58.25,
+        "pbr": 58.27,
+        "revenue_growth": 20.5,
+        "eps_growth": 38.7,
+        "roe": 153.1,
+        "operating_margin": 32.9,
+        "debt_ratio": 24.9,
+        "current_ratio": 1.4
+      },
+      "last_updated": "2026-12-04 22:13:55"
+    },
+    "financial_health": {
+      "per": 58.25,
+      "pbr": 58.27,
+      "revenue_growth": 20.5,
+      "eps_growth": 38.7,
+      "roe": 153.1,
+      "operating_margin": 32.9,
+      "debt_ratio": 24.9,
+      "current_ratio": 1.4
+    },
+    "calendar": {
+      "next_earnings": "2027-02-04",
+      "last_earnings_date": "2026-10-28",
+      "last_eps_est": 0.86,
+      "last_eps_act": 0.91,
+      "last_surprise": 6.0
+    },
+    "related_peers": [
+      {
+        "ticker": "MU",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "SNDK",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "WDC",
+        "change_pct": 0.0
+      }
+    ],
+    "sector_rank": 69,
+    "similar_score_peers": [
+      {
+        "ticker": "GLW",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "LOW",
+        "change_pct": 0.0
+      },
+      {
         "ticker": "HOOD",
         "change_pct": 0.0
       }
@@ -49256,8 +49373,8 @@
     "change_pct": 0.0,
     "market_cap": 22541678592,
     "final_score": 43.4,
-    "rank": 371,
-    "rank_change": 19,
+    "rank": 372,
+    "rank_change": 18,
     "tier": 4,
     "stats_bar": {
       "fundamentals": 28,
@@ -49362,132 +49479,15 @@
     "sector_rank": 61,
     "similar_score_peers": [
       {
-        "ticker": "GLW",
+        "ticker": "LOW",
         "change_pct": 0.0
       },
       {
-        "ticker": "LOW",
-        "change_pct": 0.0
+        "ticker": "HUBB",
+        "change_pct": -2.79
       },
       {
         "ticker": "COO",
-        "change_pct": 0.0
-      }
-    ]
-  },
-  {
-    "ticker": "FTNT",
-    "name": "포티넷",
-    "name_en": "Fortinet",
-    "exchange": "NASDAQ",
-    "sector": "기술",
-    "current_price": 168.37,
-    "change_pct": 0.0,
-    "market_cap": 126076198912,
-    "final_score": 43.4,
-    "rank": 372,
-    "rank_change": -67,
-    "tier": 4,
-    "stats_bar": {
-      "fundamentals": 65,
-      "value": 18,
-      "momentum": 52,
-      "stability": 70,
-      "risk": 27,
-      "consensus": 0,
-      "sentiment": 28
-    },
-    "score_breakdown": {
-      "value": 3.6,
-      "growth": 9.8,
-      "profitability": 13.0,
-      "momentum": 10.5,
-      "stability": 3.5,
-      "risk": 1.4,
-      "consensus": 0.0,
-      "sentiment": 1.4
-    },
-    "signals": [],
-    "levels": {
-      "pivot": 171.48,
-      "r1": 174.62,
-      "r2": 180.87,
-      "s1": 165.23,
-      "s2": 162.09
-    },
-    "technical_analysis": {
-      "candle_pattern": null,
-      "rsi": {
-        "value": 69.6,
-        "status": "bullish"
-      },
-      "volume": {
-        "pct_change": -13,
-        "status": "below_avg"
-      }
-    },
-    "consensus": {
-      "target_price": {
-        "low": 110.0,
-        "mean": 145.03432,
-        "high": 199.0
-      },
-      "recommendation": null,
-      "financial_health": {
-        "per": 58.25,
-        "pbr": 58.27,
-        "revenue_growth": 20.5,
-        "eps_growth": 38.7,
-        "roe": 153.1,
-        "operating_margin": 32.9,
-        "debt_ratio": 24.9,
-        "current_ratio": 1.4
-      },
-      "last_updated": "2026-12-04 22:13:55"
-    },
-    "financial_health": {
-      "per": 58.25,
-      "pbr": 58.27,
-      "revenue_growth": 20.5,
-      "eps_growth": 38.7,
-      "roe": 153.1,
-      "operating_margin": 32.9,
-      "debt_ratio": 24.9,
-      "current_ratio": 1.4
-    },
-    "calendar": {
-      "next_earnings": "2027-02-04",
-      "last_earnings_date": "2026-10-28",
-      "last_eps_est": 0.86,
-      "last_eps_act": 0.91,
-      "last_surprise": 6.0
-    },
-    "related_peers": [
-      {
-        "ticker": "MU",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "SNDK",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "WDC",
-        "change_pct": 0.0
-      }
-    ],
-    "sector_rank": 69,
-    "similar_score_peers": [
-      {
-        "ticker": "LOW",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "HOOD",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "SBAC",
         "change_pct": 0.0
       }
     ]
@@ -49606,15 +49606,15 @@
     "sector_rank": 15,
     "similar_score_peers": [
       {
+        "ticker": "HUBB",
+        "change_pct": -2.79
+      },
+      {
         "ticker": "HOOD",
         "change_pct": 0.0
       },
       {
-        "ticker": "COO",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "WY",
+        "ticker": "SBAC",
         "change_pct": 0.0
       }
     ]
@@ -49733,15 +49733,15 @@
     "sector_rank": 23,
     "similar_score_peers": [
       {
+        "ticker": "HOOD",
+        "change_pct": 0.0
+      },
+      {
         "ticker": "COO",
         "change_pct": 0.0
       },
       {
-        "ticker": "SBAC",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "MKC",
+        "ticker": "WY",
         "change_pct": 0.0
       }
     ]
@@ -49860,15 +49860,15 @@
     "sector_rank": 33,
     "similar_score_peers": [
       {
+        "ticker": "COO",
+        "change_pct": 0.0
+      },
+      {
         "ticker": "SBAC",
         "change_pct": 0.0
       },
       {
-        "ticker": "WY",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "SJM",
+        "ticker": "MKC",
         "change_pct": 0.0
       }
     ]
@@ -49987,15 +49987,15 @@
     "sector_rank": 52,
     "similar_score_peers": [
       {
+        "ticker": "SBAC",
+        "change_pct": 0.0
+      },
+      {
         "ticker": "WY",
         "change_pct": 0.0
       },
       {
-        "ticker": "MKC",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "SHW",
+        "ticker": "SJM",
         "change_pct": 0.0
       }
     ]
@@ -50117,15 +50117,15 @@
     "sector_rank": 34,
     "similar_score_peers": [
       {
+        "ticker": "WY",
+        "change_pct": 0.0
+      },
+      {
         "ticker": "MKC",
         "change_pct": 0.0
       },
       {
-        "ticker": "SJM",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "HUBB",
+        "ticker": "SHW",
         "change_pct": 0.0
       }
     ]
@@ -50244,11 +50244,11 @@
     "sector_rank": 18,
     "similar_score_peers": [
       {
-        "ticker": "SJM",
+        "ticker": "MKC",
         "change_pct": 0.0
       },
       {
-        "ticker": "SHW",
+        "ticker": "SJM",
         "change_pct": 0.0
       },
       {
@@ -50366,11 +50366,11 @@
     "sector_rank": 56,
     "similar_score_peers": [
       {
-        "ticker": "SHW",
+        "ticker": "SJM",
         "change_pct": 0.0
       },
       {
-        "ticker": "HUBB",
+        "ticker": "SHW",
         "change_pct": 0.0
       },
       {
@@ -50493,11 +50493,11 @@
     "sector_rank": 53,
     "similar_score_peers": [
       {
-        "ticker": "SHW",
+        "ticker": "SJM",
         "change_pct": 0.0
       },
       {
-        "ticker": "HUBB",
+        "ticker": "SHW",
         "change_pct": 0.0
       },
       {
@@ -50636,7 +50636,7 @@
     "sector_rank": 54,
     "similar_score_peers": [
       {
-        "ticker": "HUBB",
+        "ticker": "SHW",
         "change_pct": 0.0
       },
       {
@@ -51147,7 +51147,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "GPN",
+        "ticker": "FTNT",
         "change_pct": 0.0
       }
     ]
@@ -51274,7 +51274,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "FTNT",
+        "ticker": "GPN",
         "change_pct": 0.0
       }
     ]
@@ -51405,7 +51405,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "GPN",
+        "ticker": "FTNT",
         "change_pct": 0.0
       },
       {
@@ -51525,11 +51525,11 @@
     "sector_rank": 71,
     "similar_score_peers": [
       {
-        "ticker": "GPN",
+        "ticker": "FTNT",
         "change_pct": 0.0
       },
       {
-        "ticker": "FTNT",
+        "ticker": "GPN",
         "change_pct": 0.0
       },
       {
@@ -51647,7 +51647,7 @@
     "sector_rank": 63,
     "similar_score_peers": [
       {
-        "ticker": "FTNT",
+        "ticker": "GPN",
         "change_pct": 0.0
       },
       {
@@ -52561,6 +52561,128 @@
     ]
   },
   {
+    "ticker": "CMI",
+    "name": "커민스",
+    "name_en": "Cummins",
+    "exchange": "NYSE",
+    "sector": "산업재",
+    "current_price": 423.73,
+    "change_pct": 0.0,
+    "market_cap": 58037309440,
+    "final_score": 42.0,
+    "rank": 396,
+    "rank_change": -30,
+    "tier": 4,
+    "stats_bar": {
+      "fundamentals": 34,
+      "value": 65,
+      "momentum": 11,
+      "stability": 60,
+      "risk": 39,
+      "consensus": 88,
+      "sentiment": 15
+    },
+    "score_breakdown": {
+      "value": 13.2,
+      "growth": 6.3,
+      "profitability": 5.6,
+      "momentum": 2.3,
+      "stability": 3.0,
+      "risk": 2.0,
+      "consensus": 8.9,
+      "sentiment": 0.8
+    },
+    "signals": [],
+    "levels": {
+      "pivot": 426.71,
+      "r1": 430.63,
+      "r2": 437.54,
+      "s1": 419.8,
+      "s2": 415.88
+    },
+    "technical_analysis": {
+      "candle_pattern": null,
+      "rsi": {
+        "value": 53.8,
+        "status": "bullish"
+      },
+      "volume": {
+        "pct_change": -32,
+        "status": "below_avg"
+      }
+    },
+    "consensus": {
+      "target_price": {
+        "low": 462.0,
+        "mean": 620.16315,
+        "high": 879.0
+      },
+      "recommendation": null,
+      "financial_health": {
+        "per": 18.53,
+        "pbr": 4.57,
+        "revenue_growth": 13.5,
+        "eps_growth": 113.7,
+        "roe": 25.0,
+        "operating_margin": 11.8,
+        "debt_ratio": 56.6,
+        "current_ratio": 1.74
+      },
+      "last_updated": "2026-12-04 22:10:23"
+    },
+    "financial_health": {
+      "per": 18.53,
+      "pbr": 4.57,
+      "revenue_growth": 13.5,
+      "eps_growth": 113.7,
+      "roe": 25.0,
+      "operating_margin": 11.8,
+      "debt_ratio": 56.6,
+      "current_ratio": 1.74
+    },
+    "calendar": {
+      "next_earnings": "2027-02-04",
+      "last_earnings_date": "2026-11-05",
+      "last_eps_est": 8.28,
+      "last_eps_act": 8.25,
+      "last_surprise": -0.4,
+      "ex_dividend_date": "2026-11-20",
+      "dividend_payment_date": "2026-12-03",
+      "dividend_amount": 2.2,
+      "dividend_ttm": 8.4,
+      "dividend_yield": 1.93
+    },
+    "related_peers": [
+      {
+        "ticker": "SWK",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "MAS",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "CSX",
+        "change_pct": 0.0
+      }
+    ],
+    "sector_rank": 64,
+    "similar_score_peers": [
+      {
+        "ticker": "TECH",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "MRK",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "WM",
+        "change_pct": 0.0
+      }
+    ]
+  },
+  {
     "ticker": "SLB",
     "name": "슐럼버거",
     "name_en": "Schlumberger",
@@ -52570,8 +52692,8 @@
     "change_pct": 0.0,
     "market_cap": 61683277824,
     "final_score": 42.0,
-    "rank": 396,
-    "rank_change": 64,
+    "rank": 397,
+    "rank_change": 63,
     "tier": 4,
     "stats_bar": {
       "fundamentals": 21,
@@ -52674,15 +52796,15 @@
     "sector_rank": 20,
     "similar_score_peers": [
       {
-        "ticker": "TECH",
-        "change_pct": 0.0
-      },
-      {
         "ticker": "MRK",
         "change_pct": 0.0
       },
       {
-        "ticker": "WM",
+        "ticker": "PTC",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "DTE",
         "change_pct": 0.0
       }
     ]
@@ -52697,9 +52819,9 @@
     "change_pct": 0.0,
     "market_cap": 31040319488,
     "final_score": 42.0,
-    "rank": 397,
-    "rank_change": 17,
-    "tier": 4,
+    "rank": 398,
+    "rank_change": 16,
+    "tier": 5,
     "stats_bar": {
       "fundamentals": 30,
       "value": 42,
@@ -52798,18 +52920,18 @@
         "change_pct": 0.0
       }
     ],
-    "sector_rank": 64,
+    "sector_rank": 65,
     "similar_score_peers": [
-      {
-        "ticker": "MRK",
-        "change_pct": 0.0
-      },
       {
         "ticker": "PTC",
         "change_pct": 0.0
       },
       {
-        "ticker": "DTE",
+        "ticker": "WM",
+        "change_pct": 0.0
+      },
+      {
+        "ticker": "MS",
         "change_pct": 0.0
       }
     ]
@@ -52824,8 +52946,8 @@
     "change_pct": 0.0,
     "market_cap": 24024440832,
     "final_score": 42.0,
-    "rank": 398,
-    "rank_change": 20,
+    "rank": 399,
+    "rank_change": 19,
     "tier": 5,
     "stats_bar": {
       "fundamentals": 51,
@@ -52926,128 +53048,6 @@
       }
     ],
     "sector_rank": 60,
-    "similar_score_peers": [
-      {
-        "ticker": "PTC",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "WM",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "MS",
-        "change_pct": 0.0
-      }
-    ]
-  },
-  {
-    "ticker": "CMI",
-    "name": "커민스",
-    "name_en": "Cummins",
-    "exchange": "NYSE",
-    "sector": "산업재",
-    "current_price": 423.73,
-    "change_pct": 0.0,
-    "market_cap": 58037309440,
-    "final_score": 41.9,
-    "rank": 399,
-    "rank_change": -33,
-    "tier": 5,
-    "stats_bar": {
-      "fundamentals": 34,
-      "value": 65,
-      "momentum": 11,
-      "stability": 60,
-      "risk": 37,
-      "consensus": 88,
-      "sentiment": 15
-    },
-    "score_breakdown": {
-      "value": 13.2,
-      "growth": 6.3,
-      "profitability": 5.6,
-      "momentum": 2.3,
-      "stability": 3.0,
-      "risk": 1.9,
-      "consensus": 8.9,
-      "sentiment": 0.8
-    },
-    "signals": [],
-    "levels": {
-      "pivot": 426.71,
-      "r1": 430.63,
-      "r2": 437.54,
-      "s1": 419.8,
-      "s2": 415.88
-    },
-    "technical_analysis": {
-      "candle_pattern": null,
-      "rsi": {
-        "value": 53.8,
-        "status": "bullish"
-      },
-      "volume": {
-        "pct_change": -32,
-        "status": "below_avg"
-      }
-    },
-    "consensus": {
-      "target_price": {
-        "low": 462.0,
-        "mean": 620.16315,
-        "high": 879.0
-      },
-      "recommendation": null,
-      "financial_health": {
-        "per": 18.53,
-        "pbr": 4.57,
-        "revenue_growth": 13.5,
-        "eps_growth": 113.7,
-        "roe": 25.0,
-        "operating_margin": 11.8,
-        "debt_ratio": 56.6,
-        "current_ratio": 1.74
-      },
-      "last_updated": "2026-12-04 22:10:23"
-    },
-    "financial_health": {
-      "per": 18.53,
-      "pbr": 4.57,
-      "revenue_growth": 13.5,
-      "eps_growth": 113.7,
-      "roe": 25.0,
-      "operating_margin": 11.8,
-      "debt_ratio": 56.6,
-      "current_ratio": 1.74
-    },
-    "calendar": {
-      "next_earnings": "2027-02-04",
-      "last_earnings_date": "2026-11-05",
-      "last_eps_est": 8.28,
-      "last_eps_act": 8.25,
-      "last_surprise": -0.4,
-      "ex_dividend_date": "2026-11-20",
-      "dividend_payment_date": "2026-12-03",
-      "dividend_amount": 2.2,
-      "dividend_ttm": 8.4,
-      "dividend_yield": 1.93
-    },
-    "related_peers": [
-      {
-        "ticker": "SWK",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "MAS",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "CSX",
-        "change_pct": 0.0
-      }
-    ],
-    "sector_rank": 65,
     "similar_score_peers": [
       {
         "ticker": "WM",
@@ -54471,7 +54471,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "SLB",
+        "ticker": "CMI",
         "change_pct": 0.0
       }
     ]
@@ -54598,7 +54598,7 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "IR",
+        "ticker": "SLB",
         "change_pct": 0.0
       }
     ]
@@ -54721,11 +54721,11 @@
         "change_pct": 0.0
       },
       {
-        "ticker": "SLB",
+        "ticker": "CMI",
         "change_pct": 0.0
       },
       {
-        "ticker": "BRO",
+        "ticker": "IR",
         "change_pct": 0.0
       }
     ]
@@ -54843,15 +54843,15 @@
     "sector_rank": 41,
     "similar_score_peers": [
       {
+        "ticker": "CMI",
+        "change_pct": 0.0
+      },
+      {
         "ticker": "SLB",
         "change_pct": 0.0
       },
       {
-        "ticker": "IR",
-        "change_pct": 0.0
-      },
-      {
-        "ticker": "CMI",
+        "ticker": "BRO",
         "change_pct": 0.0
       }
     ]
@@ -54965,11 +54965,11 @@
     "sector_rank": 61,
     "similar_score_peers": [
       {
-        "ticker": "IR",
+        "ticker": "SLB",
         "change_pct": 0.0
       },
       {
-        "ticker": "BRO",
+        "ticker": "IR",
         "change_pct": 0.0
       },
       {
@@ -55092,11 +55092,11 @@
     "sector_rank": 67,
     "similar_score_peers": [
       {
-        "ticker": "BRO",
+        "ticker": "IR",
         "change_pct": 0.0
       },
       {
-        "ticker": "CMI",
+        "ticker": "BRO",
         "change_pct": 0.0
       },
       {
@@ -55219,7 +55219,7 @@
     "sector_rank": 23,
     "similar_score_peers": [
       {
-        "ticker": "CMI",
+        "ticker": "BRO",
         "change_pct": 0.0
       },
       {
@@ -64709,7 +64709,7 @@
       "momentum": 17,
       "stability": 27,
       "risk": 4,
-      "consensus": 66,
+      "consensus": 65,
       "sentiment": 18
     },
     "score_breakdown": {
