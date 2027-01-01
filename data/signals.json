@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 01:55:31",
+  "updated_at": "2027-01-01 21:56:30",
   "market_status": "open",
   "signals": {
     "tier_up": [],
@@ -15,24 +15,6 @@
         "diff": 64
       },
       {
-        "ticker": "FCX",
-        "name": "프리포트 맥모란",
-        "price": 50.03,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 147,
-        "diff": 34
-      },
-      {
-        "ticker": "CHRW",
-        "name": "CH 로빈슨 월드와이드",
-        "price": 145.42,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 229,
-        "diff": 34
-      },
-      {
         "ticker": "PAYC",
         "name": "페이콤 소프트웨어",
         "price": 118.96,
@@ -40,27 +22,9 @@
         "tier": 3,
         "rank": 251,
         "diff": 51
-      },
-      {
-        "ticker": "LVS",
-        "name": "라스베이거스 샌즈",
-        "price": 35.85,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 312,
-        "diff": 30
       }
     ],
     "rank_down_major": [
-      {
-        "ticker": "NCLH",
-        "name": "노르웨이지안 크루즈 라인 홀딩스",
-        "price": 17.97,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 175,
-        "diff": -43
-      },
       {
         "ticker": "HOLX",
         "name": "홀로직",
@@ -100,28 +64,28 @@
         "rank": 45
       },
       {
+        "ticker": "CBOE",
+        "name": "CBOE 글로벌 마켓",
+        "price": 384.87,
+        "change": 0.66,
+        "tier": 2,
+        "rank": 70
+      },
+      {
         "ticker": "ADSK",
         "name": "오토데스크",
-        "price": 216.19,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 97
-      },
-      {
-        "ticker": "AMCR",
-        "name": "앰코",
-        "price": 40.72,
-        "change": 0.0,
+        "price": 218.45,
+        "change": 1.05,
         "tier": 3,
-        "rank": 156
+        "rank": 101
       },
       {
-        "ticker": "IFF",
-        "name": "인터내셔널 플레이버스 앤 프래그런스",
-        "price": 78.42,
-        "change": 0.0,
+        "ticker": "TYL",
+        "name": "타일러 테크놀로지스",
+        "price": 415.72,
+        "change": 0.29,
         "tier": 5,
-        "rank": 452
+        "rank": 460
       },
       {
         "ticker": "DAY",
@@ -135,121 +99,58 @@
     "dead_cross": [],
     "rsi_overbought": [
       {
-        "ticker": "HPE",
-        "name": "휴렛 패커드 엔터프라이즈",
-        "price": 49.44,
-        "change": 0.0,
-        "tier": 1,
-        "rank": 9,
-        "rsi": 70.4
-      },
-      {
-        "ticker": "NUE",
-        "name": "뉴코",
-        "price": 278.15,
-        "change": 0.0,
-        "tier": 1,
-        "rank": 11,
-        "rsi": 70.1
-      },
-      {
-        "ticker": "GEN",
-        "name": "젠 디지털",
-        "price": 34.86,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 26,
-        "rsi": 71.7
-      },
-      {
         "ticker": "AMZN",
         "name": "아마존",
-        "price": 271.84,
-        "change": 0.0,
+        "price": 270.02,
+        "change": -0.67,
         "tier": 2,
-        "rank": 31,
-        "rsi": 83.6
+        "rank": 33,
+        "rsi": 79.2
       },
       {
         "ticker": "VLO",
         "name": "발레로 에너지",
-        "price": 375.14,
-        "change": 0.0,
+        "price": 378.55,
+        "change": 0.91,
         "tier": 2,
-        "rank": 38,
-        "rsi": 70.2
-      },
-      {
-        "ticker": "TPR",
-        "name": "테피스트리",
-        "price": 132.41,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 64,
-        "rsi": 75.6
+        "rank": 39,
+        "rsi": 71.5
       },
       {
         "ticker": "GEV",
         "name": "GE 버노바",
-        "price": 807.05,
-        "change": 0.0,
+        "price": 796.68,
+        "change": -1.28,
         "tier": 2,
-        "rank": 68,
-        "rsi": 79.6
+        "rank": 64,
+        "rsi": 75.5
       },
       {
         "ticker": "ANET",
         "name": "아리스타 네트웍스",
-        "price": 233.24,
-        "change": 0.0,
+        "price": 228.02,
+        "change": -2.24,
         "tier": 2,
-        "rank": 77,
-        "rsi": 88.6
+        "rank": 66,
+        "rsi": 81.3
       },
       {
-        "ticker": "EME",
-        "name": "엠코 그룹",
-        "price": 684.75,
-        "change": 0.0,
+        "ticker": "TPR",
+        "name": "테피스트리",
+        "price": 132.15,
+        "change": -0.2,
         "tier": 2,
-        "rank": 85,
-        "rsi": 76.6
-      },
-      {
-        "ticker": "URI",
-        "name": "유나이티드 렌탈스",
-        "price": 1120.1,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 86,
-        "rsi": 70.1
+        "rank": 72,
+        "rsi": 74.8
       },
       {
         "ticker": "DXCM",
         "name": "덱스콤",
-        "price": 82.01,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 89,
-        "rsi": 84.4
-      },
-      {
-        "ticker": "STX",
-        "name": "씨게이트 테크놀로지",
-        "price": 606.58,
-        "change": 0.0,
+        "price": 81.9,
+        "change": -0.13,
         "tier": 2,
         "rank": 94,
-        "rsi": 71.9
-      },
-      {
-        "ticker": "NRG",
-        "name": "NRG 에너지",
-        "price": 106.74,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 107,
-        "rsi": 72.0
+        "rsi": 83.3
       },
       {
         "ticker": "EA",
@@ -261,94 +162,58 @@
         "rsi": 77.7
       },
       {
-        "ticker": "CEG",
-        "name": "컨스털레이션 에너지",
-        "price": 270.99,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 142,
-        "rsi": 72.8
-      },
-      {
-        "ticker": "RDDT",
-        "name": "Reddit",
-        "price": 107.59,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 144,
-        "rsi": 72.6
-      },
-      {
         "ticker": "JBL",
         "name": "자빌",
-        "price": 293.89,
-        "change": 0.0,
+        "price": 286.92,
+        "change": -2.37,
         "tier": 3,
-        "rank": 165,
-        "rsi": 78.8
+        "rank": 161,
+        "rsi": 74.0
       },
       {
         "ticker": "GNRC",
         "name": "제네락 홀딩스",
-        "price": 238.77,
-        "change": 0.0,
+        "price": 235.59,
+        "change": -1.33,
         "tier": 3,
         "rank": 167,
-        "rsi": 76.3
-      },
-      {
-        "ticker": "TEL",
-        "name": "TE 커넥티비티",
-        "price": 216.72,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 170,
-        "rsi": 72.3
-      },
-      {
-        "ticker": "CAH",
-        "name": "카디널 헬스",
-        "price": 282.94,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 182,
-        "rsi": 82.9
+        "rsi": 72.9
       },
       {
         "ticker": "PLTR",
         "name": "팔란티어 테크놀로지스",
-        "price": 212.92,
-        "change": 0.0,
+        "price": 210.54,
+        "change": -1.12,
         "tier": 3,
-        "rank": 184,
-        "rsi": 83.9
+        "rank": 183,
+        "rsi": 79.9
       },
       {
-        "ticker": "GM",
-        "name": "제너럴 모터스",
-        "price": 90.63,
-        "change": 0.0,
+        "ticker": "CAH",
+        "name": "카디널 헬스",
+        "price": 280.96,
+        "change": -0.7,
         "tier": 3,
-        "rank": 190,
-        "rsi": 70.5
+        "rank": 185,
+        "rsi": 76.3
       },
       {
         "ticker": "IRM",
         "name": "아이언 마운틴",
-        "price": 114.96,
-        "change": 0.0,
+        "price": 112.72,
+        "change": -1.95,
         "tier": 3,
-        "rank": 197,
-        "rsi": 88.2
+        "rank": 190,
+        "rsi": 77.8
       },
       {
         "ticker": "BRK.B",
         "name": "버크셔 해서웨이 B",
-        "price": 591.36,
-        "change": 0.0,
+        "price": 587.01,
+        "change": -0.74,
         "tier": 3,
-        "rank": 216,
-        "rsi": 79.1
+        "rank": 217,
+        "rsi": 72.5
       },
       {
         "ticker": "KVUE",
@@ -360,40 +225,22 @@
         "rsi": 70.9
       },
       {
-        "ticker": "MSI",
-        "name": "모토로라 솔루션즈",
-        "price": 573.65,
-        "change": 0.0,
+        "ticker": "AVGO",
+        "name": "브로드컴",
+        "price": 386.85,
+        "change": -1.74,
         "tier": 3,
-        "rank": 231,
-        "rsi": 75.1
+        "rank": 233,
+        "rsi": 75.0
       },
       {
         "ticker": "FLEX",
         "name": "Flex Ltd.",
-        "price": 85.99,
-        "change": 0.0,
+        "price": 85.97,
+        "change": -0.02,
         "tier": 3,
         "rank": 236,
         "rsi": 81.5
-      },
-      {
-        "ticker": "AVGO",
-        "name": "브로드컴",
-        "price": 393.69,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 237,
-        "rsi": 79.2
-      },
-      {
-        "ticker": "DRI",
-        "name": "다든 레스토랑",
-        "price": 248.3,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 249,
-        "rsi": 71.1
       },
       {
         "ticker": "AES",
@@ -405,58 +252,40 @@
         "rsi": 87.5
       },
       {
-        "ticker": "CAT",
-        "name": "캐터필러",
-        "price": 574.12,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 251,
-        "rsi": 73.0
-      },
-      {
         "ticker": "CSCO",
         "name": "시스코 시스템즈",
-        "price": 137.38,
-        "change": 0.0,
+        "price": 134.31,
+        "change": -2.23,
         "tier": 4,
-        "rank": 254,
-        "rsi": 90.6
+        "rank": 252,
+        "rsi": 81.1
       },
       {
         "ticker": "CDW",
         "name": "CDW",
-        "price": 189.61,
-        "change": 0.0,
+        "price": 186.96,
+        "change": -1.4,
         "tier": 4,
         "rank": 260,
-        "rsi": 76.3
+        "rsi": 70.8
       },
       {
-        "ticker": "CPRT",
-        "name": "코파트",
-        "price": 33.66,
-        "change": 0.0,
+        "ticker": "EQIX",
+        "name": "에퀴닉스",
+        "price": 1049.22,
+        "change": -1.47,
         "tier": 4,
-        "rank": 262,
-        "rsi": 71.4
-      },
-      {
-        "ticker": "HWM",
-        "name": "하우멧 에어로스페이스",
-        "price": 245.71,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 264,
-        "rsi": 77.2
+        "rank": 277,
+        "rsi": 74.7
       },
       {
         "ticker": "VZ",
         "name": "버라이즌 커뮤니케이션스",
-        "price": 51.23,
-        "change": 0.0,
+        "price": 51.16,
+        "change": -0.14,
         "tier": 4,
-        "rank": 274,
-        "rsi": 80.4
+        "rank": 279,
+        "rsi": 79.3
       },
       {
         "ticker": "HOLX",
@@ -468,283 +297,220 @@
         "rsi": 81.2
       },
       {
-        "ticker": "EQIX",
-        "name": "에퀴닉스",
-        "price": 1064.84,
-        "change": 0.0,
+        "ticker": "CPRT",
+        "name": "코파트",
+        "price": 33.93,
+        "change": 0.8,
         "tier": 4,
-        "rank": 286,
-        "rsi": 83.8
+        "rank": 282,
+        "rsi": 73.2
       },
       {
         "ticker": "PWR",
         "name": "콴타 서비시스",
-        "price": 669.24,
-        "change": 0.0,
+        "price": 659.3,
+        "change": -1.49,
         "tier": 4,
-        "rank": 292,
-        "rsi": 80.5
-      },
-      {
-        "ticker": "EMR",
-        "name": "에머슨 일렉트릭",
-        "price": 162.81,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 294,
-        "rsi": 70.9
-      },
-      {
-        "ticker": "DHR",
-        "name": "다나허",
-        "price": 237.23,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 299,
-        "rsi": 75.3
+        "rank": 289,
+        "rsi": 74.1
       },
       {
         "ticker": "FTNT",
         "name": "포티넷",
-        "price": 214.82,
-        "change": 0.0,
+        "price": 213.67,
+        "change": -0.54,
         "tier": 4,
         "rank": 302,
-        "rsi": 91.0
+        "rsi": 89.1
       },
       {
-        "ticker": "UHS",
-        "name": "유니버설 헬스 서비시스",
-        "price": 195.23,
-        "change": 0.0,
+        "ticker": "DHR",
+        "name": "다나허",
+        "price": 236.33,
+        "change": -0.38,
         "tier": 4,
-        "rank": 320,
-        "rsi": 84.8
-      },
-      {
-        "ticker": "NTAP",
-        "name": "넷앱",
-        "price": 206.05,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 330,
-        "rsi": 77.1
+        "rank": 303,
+        "rsi": 73.1
       },
       {
         "ticker": "P",
         "name": "Everpure",
-        "price": 139.17,
-        "change": 0.0,
+        "price": 136.02,
+        "change": -2.26,
         "tier": 4,
-        "rank": 333,
-        "rsi": 80.6
+        "rank": 319,
+        "rsi": 75.8
+      },
+      {
+        "ticker": "UHS",
+        "name": "유니버설 헬스 서비시스",
+        "price": 194.96,
+        "change": -0.14,
+        "tier": 4,
+        "rank": 325,
+        "rsi": 83.9
+      },
+      {
+        "ticker": "NTAP",
+        "name": "넷앱",
+        "price": 202.35,
+        "change": -1.8,
+        "tier": 4,
+        "rank": 327,
+        "rsi": 72.7
       },
       {
         "ticker": "IQV",
         "name": "아이큐비아 홀딩스",
-        "price": 274.02,
-        "change": 0.0,
+        "price": 272.96,
+        "change": -0.39,
         "tier": 4,
-        "rank": 336,
-        "rsi": 84.6
-      },
-      {
-        "ticker": "ORCL",
-        "name": "오라클",
-        "price": 113.42,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 337,
-        "rsi": 73.0
+        "rank": 339,
+        "rsi": 81.5
       },
       {
         "ticker": "TMO",
         "name": "써모 피셔 사이언티픽",
-        "price": 724.79,
-        "change": 0.0,
+        "price": 720.36,
+        "change": -0.61,
         "tier": 4,
         "rank": 344,
-        "rsi": 77.0
-      },
-      {
-        "ticker": "UPS",
-        "name": "유나이티드 파셀 서비스",
-        "price": 114.45,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 353,
-        "rsi": 70.1
+        "rsi": 73.6
       },
       {
         "ticker": "APP",
         "name": "앱러빈",
-        "price": 495.14,
-        "change": 0.0,
+        "price": 493.24,
+        "change": -0.38,
         "tier": 4,
-        "rank": 362,
-        "rsi": 74.6
+        "rank": 363,
+        "rsi": 73.3
       },
       {
         "ticker": "RVTY",
         "name": "레비티",
-        "price": 156.12,
-        "change": 0.0,
+        "price": 156.31,
+        "change": 0.12,
         "tier": 4,
-        "rank": 368,
-        "rsi": 73.7
+        "rank": 373,
+        "rsi": 74.0
       },
       {
         "ticker": "CRL",
         "name": "찰스 리버 래버러토리스 인터내셔널",
-        "price": 360.53,
-        "change": 0.0,
+        "price": 358.59,
+        "change": -0.54,
         "tier": 4,
-        "rank": 386,
-        "rsi": 82.1
-      },
-      {
-        "ticker": "T",
-        "name": "AT&T",
-        "price": 24.21,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 394,
-        "rsi": 80.2
+        "rank": 390,
+        "rsi": 79.1
       },
       {
         "ticker": "VRSN",
         "name": "베리사인",
-        "price": 351.45,
-        "change": 0.0,
+        "price": 349.98,
+        "change": -0.42,
         "tier": 5,
         "rank": 399,
-        "rsi": 82.8
+        "rsi": 80.2
+      },
+      {
+        "ticker": "T",
+        "name": "AT&T",
+        "price": 24.27,
+        "change": 0.25,
+        "tier": 5,
+        "rank": 402,
+        "rsi": 80.6
       },
       {
         "ticker": "ABT",
         "name": "애보트",
-        "price": 111.44,
-        "change": 0.0,
+        "price": 110.01,
+        "change": -1.28,
         "tier": 5,
-        "rank": 412,
-        "rsi": 79.8
-      },
-      {
-        "ticker": "CMI",
-        "name": "커민스",
-        "price": 446.26,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 417,
+        "rank": 411,
         "rsi": 72.3
       },
       {
         "ticker": "FFIV",
         "name": "F5",
-        "price": 465.82,
-        "change": 0.0,
+        "price": 466.28,
+        "change": 0.1,
         "tier": 5,
         "rank": 423,
-        "rsi": 86.1
+        "rsi": 86.2
       },
       {
         "ticker": "ISRG",
         "name": "인튜이티브 서지컬",
-        "price": 429.76,
-        "change": 0.0,
+        "price": 430.44,
+        "change": 0.16,
         "tier": 5,
-        "rank": 437,
-        "rsi": 75.0
-      },
-      {
-        "ticker": "JCI",
-        "name": "존슨 콘트롤즈 인터내셔널",
-        "price": 141.53,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 439,
-        "rsi": 72.9
+        "rank": 440,
+        "rsi": 75.2
       },
       {
         "ticker": "ILMN",
         "name": "Illumina, Inc.",
-        "price": 233.26,
-        "change": 0.0,
+        "price": 232.52,
+        "change": -0.32,
         "tier": 5,
-        "rank": 441,
-        "rsi": 80.5
-      },
-      {
-        "ticker": "WAT",
-        "name": "워터스",
-        "price": 480.07,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 444,
-        "rsi": 73.2
+        "rank": 442,
+        "rsi": 79.3
       },
       {
         "ticker": "HCA",
         "name": "HCA 헬스케어",
-        "price": 512.19,
-        "change": 0.0,
+        "price": 508.76,
+        "change": -0.67,
         "tier": 5,
-        "rank": 446,
-        "rsi": 77.5
+        "rank": 447,
+        "rsi": 73.6
       },
       {
         "ticker": "PANW",
         "name": "팔로알토 네트웍스",
-        "price": 522.92,
-        "change": 0.0,
+        "price": 514.17,
+        "change": -1.67,
         "tier": 5,
-        "rank": 451,
-        "rsi": 89.7
+        "rank": 452,
+        "rsi": 82.8
       },
       {
         "ticker": "F",
         "name": "포드",
-        "price": 12.43,
-        "change": 0.0,
+        "price": 12.39,
+        "change": -0.32,
         "tier": 5,
-        "rank": 454,
-        "rsi": 72.6
-      },
-      {
-        "ticker": "BE",
-        "name": "Bloom Energy",
-        "price": 210.36,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 471,
-        "rsi": 70.9
+        "rank": 457,
+        "rsi": 71.3
       },
       {
         "ticker": "MCHP",
         "name": "마이크로칩 테크놀로지",
-        "price": 65.9,
-        "change": 0.0,
+        "price": 65.04,
+        "change": -1.31,
         "tier": 5,
-        "rank": 484,
-        "rsi": 73.3
+        "rank": 483,
+        "rsi": 70.1
       },
       {
         "ticker": "CRWD",
         "name": "크라우드스트라이크 홀딩스",
-        "price": 272.1,
-        "change": 0.0,
+        "price": 269.57,
+        "change": -0.93,
         "tier": 5,
         "rank": 485,
-        "rsi": 82.3
+        "rsi": 78.9
       },
       {
         "ticker": "AKAM",
         "name": "아카마이 테크놀로지스",
-        "price": 125.32,
-        "change": 0.0,
+        "price": 122.62,
+        "change": -2.15,
         "tier": 5,
         "rank": 486,
-        "rsi": 84.9
+        "rsi": 76.6
       },
       {
         "ticker": "WBD",
@@ -758,67 +524,94 @@
       {
         "ticker": "TSLA",
         "name": "테슬라",
-        "price": 387.54,
-        "change": 0.0,
+        "price": 389.99,
+        "change": 0.63,
         "tier": 5,
-        "rank": 492,
-        "rsi": 79.1
-      },
-      {
-        "ticker": "AXON",
-        "name": "액손 엔터프라이즈",
-        "price": 433.06,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 494,
-        "rsi": 70.1
+        "rank": 493,
+        "rsi": 79.9
       }
     ],
     "rsi_oversold": [
       {
         "ticker": "HAS",
         "name": "해즈브로",
-        "price": 103.9,
-        "change": 0.0,
+        "price": 105.58,
+        "change": 1.62,
         "tier": 1,
-        "rank": 6,
-        "rsi": 24.9
+        "rank": 7,
+        "rsi": 29.3
       },
       {
         "ticker": "MAS",
         "name": "매스코",
-        "price": 76.33,
-        "change": 0.0,
+        "price": 74.57,
+        "change": -2.31,
         "tier": 1,
-        "rank": 16,
-        "rsi": 16.5
+        "rank": 14,
+        "rsi": 13.9
+      },
+      {
+        "ticker": "HST",
+        "name": "호스트 호텔 앤 리조트",
+        "price": 23.48,
+        "change": -2.85,
+        "tier": 1,
+        "rank": 20,
+        "rsi": 27.2
       },
       {
         "ticker": "STZ",
         "name": "콘스텔레이션 브랜즈",
-        "price": 128.14,
-        "change": 0.0,
+        "price": 127.32,
+        "change": -0.64,
         "tier": 2,
         "rank": 37,
-        "rsi": 20.9
+        "rsi": 20.2
+      },
+      {
+        "ticker": "REG",
+        "name": "리젠시 센터스",
+        "price": 71.9,
+        "change": -1.06,
+        "tier": 2,
+        "rank": 55,
+        "rsi": 28.8
       },
       {
         "ticker": "CRM",
         "name": "세일즈포스",
-        "price": 152.95,
-        "change": 0.0,
+        "price": 152.53,
+        "change": -0.27,
         "tier": 2,
-        "rank": 75,
-        "rsi": 20.2
+        "rank": 77,
+        "rsi": 19.9
+      },
+      {
+        "ticker": "WSM",
+        "name": "윌리엄스 소노마",
+        "price": 169.42,
+        "change": -2.19,
+        "tier": 3,
+        "rank": 125,
+        "rsi": 29.4
       },
       {
         "ticker": "BMY",
         "name": "브리스톨 마이어스 스큅",
-        "price": 56.04,
-        "change": 0.0,
+        "price": 55.3,
+        "change": -1.32,
         "tier": 3,
-        "rank": 150,
-        "rsi": 29.2
+        "rank": 142,
+        "rsi": 27.5
+      },
+      {
+        "ticker": "AMCR",
+        "name": "앰코",
+        "price": 40.1,
+        "change": -1.52,
+        "tier": 3,
+        "rank": 154,
+        "rsi": 26.6
       },
       {
         "ticker": "CTVA",
@@ -830,22 +623,40 @@
         "rsi": 4.6
       },
       {
+        "ticker": "HLT",
+        "name": "힐튼 월드와이드 홀딩스",
+        "price": 350.32,
+        "change": -1.99,
+        "tier": 3,
+        "rank": 174,
+        "rsi": 26.6
+      },
+      {
+        "ticker": "PKG",
+        "name": "패키징 코퍼레이션 오브 아메리카",
+        "price": 225.01,
+        "change": -2.13,
+        "tier": 3,
+        "rank": 207,
+        "rsi": 29.4
+      },
+      {
         "ticker": "HD",
         "name": "홈 디포",
-        "price": 324.49,
-        "change": 0.0,
+        "price": 319.86,
+        "change": -1.43,
         "tier": 3,
-        "rank": 233,
-        "rsi": 23.8
+        "rank": 231,
+        "rsi": 21.3
       },
       {
         "ticker": "PHM",
         "name": "폴티 그룹",
-        "price": 110.52,
-        "change": 0.0,
+        "price": 108.46,
+        "change": -1.86,
         "tier": 3,
-        "rank": 241,
-        "rsi": 14.3
+        "rank": 235,
+        "rsi": 12.9
       },
       {
         "ticker": "PAYC",
@@ -859,47 +670,47 @@
       {
         "ticker": "LOW",
         "name": "로우스",
-        "price": 215.55,
-        "change": 0.0,
+        "price": 212.71,
+        "change": -1.32,
         "tier": 4,
-        "rank": 257,
-        "rsi": 26.5
+        "rank": 256,
+        "rsi": 24.0
       },
       {
         "ticker": "GL",
         "name": "글로브 라이프",
-        "price": 141.13,
-        "change": 0.0,
+        "price": 140.89,
+        "change": -0.17,
         "tier": 4,
-        "rank": 271,
-        "rsi": 28.9
+        "rank": 274,
+        "rsi": 28.4
       },
       {
         "ticker": "CHD",
         "name": "처치 앤드 드와이트",
-        "price": 107.33,
-        "change": 0.0,
+        "price": 107.3,
+        "change": -0.03,
         "tier": 4,
-        "rank": 278,
-        "rsi": 28.0
+        "rank": 286,
+        "rsi": 27.9
       },
       {
         "ticker": "TROW",
         "name": "티 로웨 프라이스 그룹",
-        "price": 92.6,
-        "change": 0.0,
+        "price": 91.92,
+        "change": -0.73,
         "tier": 4,
-        "rank": 313,
-        "rsi": 28.4
+        "rank": 315,
+        "rsi": 26.8
       },
       {
         "ticker": "DHI",
         "name": "D R 호튼",
-        "price": 127.09,
-        "change": 0.0,
+        "price": 124.84,
+        "change": -1.77,
         "tier": 4,
-        "rank": 317,
-        "rsi": 15.7
+        "rank": 316,
+        "rsi": 14.3
       },
       {
         "ticker": "BF.B",
@@ -907,35 +718,62 @@
         "price": 26.98,
         "change": 0.0,
         "tier": 4,
-        "rank": 354,
+        "rank": 358,
         "rsi": 22.4
       },
       {
         "ticker": "CL",
         "name": "콜게이트 팜올리브",
-        "price": 94.2,
-        "change": 0.0,
+        "price": 94.06,
+        "change": -0.15,
         "tier": 4,
-        "rank": 359,
-        "rsi": 29.3
+        "rank": 361,
+        "rsi": 28.9
       },
       {
         "ticker": "NVR",
         "name": "NVR",
-        "price": 4703.87,
-        "change": 0.0,
+        "price": 4663.01,
+        "change": -0.87,
         "tier": 4,
         "rank": 381,
-        "rsi": 15.6
+        "rsi": 15.0
+      },
+      {
+        "ticker": "PNR",
+        "name": "펜테어",
+        "price": 63.99,
+        "change": -1.4,
+        "tier": 4,
+        "rank": 395,
+        "rsi": 29.2
+      },
+      {
+        "ticker": "AWK",
+        "name": "아메리칸 워터 웍스",
+        "price": 151.26,
+        "change": -0.52,
+        "tier": 5,
+        "rank": 415,
+        "rsi": 28.9
       },
       {
         "ticker": "CLX",
         "name": "크로락스",
-        "price": 102.74,
-        "change": 0.0,
+        "price": 101.58,
+        "change": -1.13,
         "tier": 5,
-        "rank": 421,
-        "rsi": 23.2
+        "rank": 420,
+        "rsi": 21.8
+      },
+      {
+        "ticker": "CARR",
+        "name": "캐리어 글로벌",
+        "price": 47.41,
+        "change": -4.03,
+        "tier": 5,
+        "rank": 445,
+        "rsi": 26.7
       },
       {
         "ticker": "TAP",
@@ -947,12 +785,21 @@
         "rsi": 22.7
       },
       {
+        "ticker": "ERIE",
+        "name": "이리 인뎀너티",
+        "price": 251.39,
+        "change": -0.59,
+        "tier": 5,
+        "rank": 467,
+        "rsi": 29.0
+      },
+      {
         "ticker": "LEN",
         "name": "레나",
-        "price": 60.63,
-        "change": 0.0,
+        "price": 60.54,
+        "change": -0.15,
         "tier": 5,
-        "rank": 483,
+        "rank": 484,
         "rsi": 7.9
       },
       {
@@ -967,1662 +814,192 @@
     ],
     "candle_bullish": [
       {
-        "ticker": "KIM",
-        "name": "킴코 리얼티",
-        "price": 24.81,
-        "change": 0.0,
+        "ticker": "ADM",
+        "name": "아처 대니얼스 미들랜드",
+        "price": 62.85,
+        "change": 1.34,
         "tier": 1,
-        "rank": 24,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
+        "rank": 17,
+        "pattern": "상승 장악형",
+        "desc": "강력한 매수세로 추세 반전"
       },
       {
-        "ticker": "TRV",
-        "name": "트래블러스 컴퍼니즈",
-        "price": 385.44,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 32,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "CSX",
-        "name": "CSX",
-        "price": 49.62,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 35,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "VICI",
-        "name": "비치 프라퍼티스",
-        "price": 23.55,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 47,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "META",
-        "name": "메타 플랫폼스(페이스북)",
-        "price": 705.19,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 49,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "APH",
-        "name": "암페놀",
-        "price": 77.75,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 52,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "REG",
-        "name": "리젠시 센터스",
-        "price": 72.67,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 54,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "BNY",
-        "name": "BNY Mellon",
-        "price": 140.26,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 60,
+        "ticker": "CVX",
+        "name": "셰브론",
+        "price": 215.87,
+        "change": 1.29,
+        "tier": 1,
+        "rank": 22,
         "pattern": "망치형",
         "desc": "하락 추세에서 바닥 반전 신호"
       },
       {
         "ticker": "RL",
         "name": "랄프 로렌",
-        "price": 372.89,
-        "change": 0.0,
+        "price": 368.18,
+        "change": -1.26,
         "tier": 2,
-        "rank": 63,
+        "rank": 65,
         "pattern": "망치형",
         "desc": "하락 추세에서 바닥 반전 신호"
       },
       {
-        "ticker": "NEE",
-        "name": "넥스트에라 에너지",
-        "price": 83.12,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 67,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "GEV",
-        "name": "GE 버노바",
-        "price": 807.05,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 68,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "PNC",
-        "name": "PNC 파이낸셜 서비시스 그룹",
-        "price": 200.42,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 71,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "KEYS",
-        "name": "키사이트 테크놀로지스",
-        "price": 299.63,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 73,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "MTB",
-        "name": "M&T 뱅크",
-        "price": 189.06,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 74,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "CRM",
-        "name": "세일즈포스",
-        "price": 152.95,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 75,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "ANET",
-        "name": "아리스타 네트웍스",
-        "price": 233.24,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 77,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "MPWR",
-        "name": "모놀리식 파워 시스템즈",
-        "price": 1405.98,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 78,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "TFC",
-        "name": "트루이스트 파이낸셜",
-        "price": 42.04,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 79,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "DIS",
-        "name": "월트 디즈니",
-        "price": 134.86,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 80,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "ZBRA",
-        "name": "지브라 테크놀로지스",
-        "price": 325.77,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 82,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "AIZ",
-        "name": "어슈런트",
-        "price": 305.8,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 83,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "EME",
-        "name": "엠코 그룹",
-        "price": 684.75,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 85,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "URI",
-        "name": "유나이티드 렌탈스",
-        "price": 1120.1,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 86,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "TXN",
-        "name": "텍사스 인스트루먼츠",
-        "price": 287.08,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 90,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "INVH",
-        "name": "인비테이션 홈즈",
-        "price": 27.28,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 91,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "EXPE",
-        "name": "익스피디아 그룹",
-        "price": 229.95,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 92,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "PSA",
-        "name": "퍼블릭 스토리지",
-        "price": 321.7,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 95,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "VST",
-        "name": "비스트라 에너지",
-        "price": 142.48,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 96,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "KO",
-        "name": "코카콜라",
-        "price": 94.11,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 100,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "ABNB",
-        "name": "에어비앤비",
-        "price": 181.71,
-        "change": 0.0,
+        "ticker": "BG",
+        "name": "번지 글로벌",
+        "price": 91.16,
+        "change": 3.73,
         "tier": 3,
         "rank": 102,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
+        "pattern": "샛별형",
+        "desc": "강력한 바닥 반전 3봉 패턴"
       },
       {
-        "ticker": "AIG",
-        "name": "아메리칸 인터내셔널 그룹",
-        "price": 77.29,
-        "change": 0.0,
+        "ticker": "XOM",
+        "name": "엑슨 모빌",
+        "price": 163.73,
+        "change": 1.19,
         "tier": 3,
         "rank": 108,
         "pattern": "망치형",
         "desc": "하락 추세에서 바닥 반전 신호"
       },
       {
-        "ticker": "NDSN",
-        "name": "노드슨",
-        "price": 322.94,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 109,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "FRT",
-        "name": "페더럴 리얼티 인베스트먼트 트러스트",
-        "price": 109.41,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 112,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "MA",
-        "name": "마스터카드",
-        "price": 676.52,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 113,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "CPAY",
-        "name": "코페이",
-        "price": 465.71,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 114,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
         "ticker": "ALGN",
         "name": "얼라인 테크놀로지",
-        "price": 143.22,
-        "change": 0.0,
+        "price": 142.63,
+        "change": -0.41,
         "tier": 3,
-        "rank": 116,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "AVY",
-        "name": "에이버리 데니슨",
-        "price": 175.07,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 121,
+        "rank": 118,
         "pattern": "망치형",
         "desc": "하락 추세에서 바닥 반전 신호"
       },
       {
         "ticker": "CFG",
         "name": "시티즌스 파이낸셜 그룹",
-        "price": 55.0,
-        "change": 0.0,
+        "price": 54.69,
+        "change": -0.56,
         "tier": 3,
-        "rank": 123,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "VRT",
-        "name": "Vertiv",
-        "price": 180.58,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 130,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "C",
-        "name": "씨티그룹",
-        "price": 110.65,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 131,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "V",
-        "name": "비자",
-        "price": 443.11,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 136,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "AEP",
-        "name": "아메리칸 일렉트릭 파워",
-        "price": 124.86,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 137,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "IVZ",
-        "name": "인베스코",
-        "price": 27.76,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 138,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "KEY",
-        "name": "키코프",
-        "price": 17.87,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 139,
+        "rank": 127,
         "pattern": "망치형",
         "desc": "하락 추세에서 바닥 반전 신호"
       },
       {
         "ticker": "INCY",
         "name": "인사이트",
-        "price": 113.21,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 140,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "RDDT",
-        "name": "Reddit",
-        "price": 107.59,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 144,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "FTV",
-        "name": "포티브",
-        "price": 64.19,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 146,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "BLK",
-        "name": "블랙록",
-        "price": 1121.94,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 148,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "BEN",
-        "name": "프랭클린 리소시스",
-        "price": 30.77,
-        "change": 0.0,
+        "price": 112.74,
+        "change": -0.42,
         "tier": 3,
         "rank": 151,
         "pattern": "망치형",
         "desc": "하락 추세에서 바닥 반전 신호"
       },
       {
-        "ticker": "BALL",
-        "name": "볼",
-        "price": 64.78,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 152,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "AMCR",
-        "name": "앰코",
-        "price": 40.72,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 156,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "MMM",
-        "name": "3M",
-        "price": 188.44,
-        "change": 0.0,
+        "ticker": "CI",
+        "name": "시그나 그룹",
+        "price": 264.13,
+        "change": -0.05,
         "tier": 3,
         "rank": 160,
         "pattern": "망치형",
         "desc": "하락 추세에서 바닥 반전 신호"
       },
       {
-        "ticker": "EXR",
-        "name": "엑스트라 스페이스 스토리지",
-        "price": 156.72,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 163,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "JBL",
-        "name": "자빌",
-        "price": 293.89,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 165,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "PPL",
-        "name": "PPL",
-        "price": 32.9,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 166,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "TEL",
-        "name": "TE 커넥티비티",
-        "price": 216.72,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 170,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "WYNN",
-        "name": "윈 리조트",
-        "price": 79.77,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 174,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "PPG",
-        "name": "PPG 인더스트리스",
-        "price": 115.49,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 181,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "PG",
-        "name": "P&G",
-        "price": 173.85,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 183,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "TT",
-        "name": "트레인 테크놀로지스",
-        "price": 389.77,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 185,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "WAB",
-        "name": "웨스팅하우스 에어 브레이크 테크놀로지",
-        "price": 287.57,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 188,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
         "ticker": "J",
         "name": "제이콥스 솔루션즈",
-        "price": 143.87,
-        "change": 0.0,
+        "price": 142.7,
+        "change": -0.81,
         "tier": 3,
-        "rank": 192,
+        "rank": 195,
         "pattern": "망치형",
         "desc": "하락 추세에서 바닥 반전 신호"
       },
       {
-        "ticker": "WEC",
-        "name": "WEC 에너지 그룹",
-        "price": 116.59,
-        "change": 0.0,
+        "ticker": "COST",
+        "name": "코스트코",
+        "price": 1051.37,
+        "change": -0.23,
         "tier": 3,
-        "rank": 196,
+        "rank": 201,
         "pattern": "망치형",
         "desc": "하락 추세에서 바닥 반전 신호"
       },
       {
-        "ticker": "DOC",
-        "name": "헬스피크 프로퍼티스",
-        "price": 20.55,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 198,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "AMP",
-        "name": "아메리프라이즈 파이낸셜",
-        "price": 473.82,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 199,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "TDY",
-        "name": "텔레다인 테크놀로지스",
-        "price": 663.58,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 205,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "A",
-        "name": "애질런트 테크놀로지스",
-        "price": 183.71,
-        "change": 0.0,
+        "ticker": "NFLX",
+        "name": "넷플릭스",
+        "price": 62.34,
+        "change": 0.1,
         "tier": 3,
         "rank": 206,
         "pattern": "망치형",
         "desc": "하락 추세에서 바닥 반전 신호"
       },
       {
-        "ticker": "RF",
-        "name": "리전스 파이낸셜",
-        "price": 24.14,
-        "change": 0.0,
+        "ticker": "EBAY",
+        "name": "이베이",
+        "price": 95.55,
+        "change": 0.22,
         "tier": 3,
-        "rank": 207,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "PKG",
-        "name": "패키징 코퍼레이션 오브 아메리카",
-        "price": 229.91,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 214,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "ED",
-        "name": "컨솔리데이티드 에디슨",
-        "price": 116.61,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 215,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "JPM",
-        "name": "제이피모건 체이스",
-        "price": 308.22,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 219,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "IEX",
-        "name": "아이덱스",
-        "price": 229.13,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 220,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "OTIS",
-        "name": "오티스 월드와이드",
-        "price": 69.66,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 222,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "AOS",
-        "name": "A O 스미스",
-        "price": 60.77,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 227,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "HON",
-        "name": "허니웰 인터내셔널",
-        "price": 233.21,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 228,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "KLAC",
-        "name": "KLA",
-        "price": 137.29,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 232,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "HD",
-        "name": "홈 디포",
-        "price": 324.49,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 233,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "AMD",
-        "name": "AMD",
-        "price": 473.05,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 240,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "ECHO",
-        "name": "EchoStar",
-        "price": 99.52,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 242,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "IBKR",
-        "name": "인터랙티브 브로커스 그룹",
-        "price": 80.19,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 250,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "OKE",
-        "name": "원오크",
-        "price": 94.9,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 252,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "FAST",
-        "name": "패스널",
-        "price": 51.85,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 255,
+        "rank": 211,
         "pattern": "망치형",
         "desc": "하락 추세에서 바닥 반전 신호"
       },
       {
         "ticker": "LOW",
         "name": "로우스",
-        "price": 215.55,
-        "change": 0.0,
+        "price": 212.71,
+        "change": -1.32,
         "tier": 4,
-        "rank": 257,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "MGM",
-        "name": "MGM 리조트 인터내셔널",
-        "price": 32.15,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 258,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "HWM",
-        "name": "하우멧 에어로스페이스",
-        "price": 245.71,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 264,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "BDX",
-        "name": "벡톤 디킨슨",
-        "price": 213.74,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 268,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "EXC",
-        "name": "엑셀론",
-        "price": 43.61,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 270,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "PLD",
-        "name": "프로로지스",
-        "price": 129.58,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 273,
+        "rank": 256,
         "pattern": "망치형",
         "desc": "하락 추세에서 바닥 반전 신호"
       },
       {
         "ticker": "VZ",
         "name": "버라이즌 커뮤니케이션스",
-        "price": 51.23,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 274,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "SNA",
-        "name": "스냅 온",
-        "price": 348.15,
-        "change": 0.0,
+        "price": 51.16,
+        "change": -0.14,
         "tier": 4,
         "rank": 279,
         "pattern": "망치형",
         "desc": "하락 추세에서 바닥 반전 신호"
       },
       {
-        "ticker": "MAR",
-        "name": "메리어트 인터내셔널",
-        "price": 408.38,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 280,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "NSC",
-        "name": "노퍽 서던",
-        "price": 331.41,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 282,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "ORLY",
-        "name": "오릴리 오토모티브",
-        "price": 89.78,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 284,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "SO",
-        "name": "서던 컴퍼니",
-        "price": 93.27,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 285,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "EQIX",
-        "name": "에퀴닉스",
-        "price": 1064.84,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 286,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "GLW",
-        "name": "코닝",
-        "price": 104.44,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 289,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "HUBB",
-        "name": "허벨",
-        "price": 440.29,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 291,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "JNJ",
-        "name": "존슨 앤 존슨",
-        "price": 257.93,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 293,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "EMR",
-        "name": "에머슨 일렉트릭",
-        "price": 162.81,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 294,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "MCK",
-        "name": "매케슨",
-        "price": 1105.25,
-        "change": 0.0,
+        "ticker": "FITB",
+        "name": "피프스 서드 뱅코프",
+        "price": 45.76,
+        "change": -1.38,
         "tier": 4,
         "rank": 295,
         "pattern": "망치형",
         "desc": "하락 추세에서 바닥 반전 신호"
       },
       {
-        "ticker": "DHR",
-        "name": "다나허",
-        "price": 237.23,
-        "change": 0.0,
+        "ticker": "WMT",
+        "name": "월마트",
+        "price": 123.21,
+        "change": -0.07,
         "tier": 4,
-        "rank": 299,
+        "rank": 382,
         "pattern": "망치형",
         "desc": "하락 추세에서 바닥 반전 신호"
       },
       {
-        "ticker": "DLTR",
-        "name": "달러 트리",
-        "price": 149.38,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 300,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "WELL",
-        "name": "웰타워",
-        "price": 261.72,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 305,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "WFC",
-        "name": "웰스 파고",
-        "price": 78.48,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 308,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "DG",
-        "name": "달러 제너럴",
-        "price": 141.92,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 309,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "PH",
-        "name": "파커 하니핀",
-        "price": 950.96,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 310,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "FE",
-        "name": "퍼스트에너지",
-        "price": 45.36,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 316,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "XYZ",
-        "name": "블록",
-        "price": 72.49,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 318,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "TDG",
-        "name": "트랜스다임 그룹",
-        "price": 1293.24,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 319,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "PYPL",
-        "name": "페이팔 홀딩스",
-        "price": 55.84,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 322,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "ON",
-        "name": "온 세미컨덕터",
-        "price": 66.52,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 324,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "ECL",
-        "name": "에코랩",
-        "price": 304.19,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 328,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "APD",
-        "name": "에어 프로덕츠 앤 케미컬스",
-        "price": 293.59,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 334,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "HBAN",
-        "name": "헌팅턴 뱅크셰어스",
-        "price": 13.26,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 343,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "TMO",
-        "name": "써모 피셔 사이언티픽",
-        "price": 724.79,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 344,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "PNW",
-        "name": "피나클 웨스트 캐피탈",
-        "price": 99.1,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 346,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "NI",
-        "name": "나이소스 에너지",
-        "price": 42.97,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 348,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "GPN",
-        "name": "글로벌 페이먼츠",
-        "price": 87.23,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 350,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "PFE",
-        "name": "화이자",
-        "price": 26.55,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 352,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "XYL",
-        "name": "자일럼",
-        "price": 96.18,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 355,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "TRGP",
-        "name": "타르가 리소시스",
-        "price": 318.68,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 356,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "CL",
-        "name": "콜게이트 팜올리브",
-        "price": 94.2,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 359,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "CNP",
-        "name": "센터포인트 에너지",
-        "price": 39.98,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 360,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "KMB",
-        "name": "킴벌리 클라크",
-        "price": 99.76,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 365,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "SRE",
-        "name": "셈프라",
-        "price": 77.88,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 366,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "AXP",
-        "name": "아메리칸 익스프레스",
-        "price": 301.47,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 367,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "HSIC",
-        "name": "헨리 셰인",
-        "price": 84.78,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 369,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "DD",
-        "name": "듀폰 드 느무르",
-        "price": 151.81,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 373,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "PEG",
-        "name": "퍼블릭 서비스 엔터프라이즈 그룹",
-        "price": 74.22,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 374,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "PM",
-        "name": "필립 모리스 인터내셔널",
-        "price": 184.48,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 376,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "NWSA",
-        "name": "뉴스 코퍼레이션 A",
-        "price": 26.38,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 377,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "DTE",
-        "name": "DTE 에너지",
-        "price": 135.0,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 378,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "MCO",
-        "name": "무디스",
-        "price": 480.68,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 384,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "PNR",
-        "name": "펜테어",
-        "price": 64.9,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 389,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "ETN",
-        "name": "이튼",
-        "price": 331.14,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 390,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "IR",
-        "name": "잉가솔 랜드",
-        "price": 83.69,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 393,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "GE",
-        "name": "제너럴 일렉트릭 에어로스페이스",
-        "price": 351.43,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 395,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "WMB",
-        "name": "윌리엄스 컴퍼니스",
-        "price": 74.04,
-        "change": 0.0,
+        "ticker": "MCD",
+        "name": "맥도날드",
+        "price": 288.55,
+        "change": -0.06,
         "tier": 5,
-        "rank": 398,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "VTRS",
-        "name": "비아트리스",
-        "price": 19.12,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 400,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "MS",
-        "name": "모간 스탠리",
-        "price": 164.37,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 401,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "TJX",
-        "name": "TJX 컴퍼니즈",
-        "price": 139.91,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 404,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "LII",
-        "name": "레녹스 인터내셔널",
-        "price": 343.95,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 405,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "MSCI",
-        "name": "MSCI",
-        "price": 652.18,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 410,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "BIIB",
-        "name": "바이오젠",
-        "price": 304.38,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 414,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "CMI",
-        "name": "커민스",
-        "price": 446.26,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 417,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "BKR",
-        "name": "베이커 휴즈",
-        "price": 48.58,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 418,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "BAC",
-        "name": "뱅크 오브 아메리카",
-        "price": 46.7,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 425,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "LNT",
-        "name": "얼라이언트 에너지",
-        "price": 70.23,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 426,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "SW",
-        "name": "스머핏 웨스트록",
-        "price": 38.46,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 427,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "D",
-        "name": "도미니언 에너지",
-        "price": 66.26,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 428,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "CMG",
-        "name": "치폴레 멕시칸 그릴",
-        "price": 37.25,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 429,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "APTV",
-        "name": "앱티브",
-        "price": 36.66,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 436,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "DLR",
-        "name": "디지털 리얼티 트러스트",
-        "price": 169.92,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 438,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "TSCO",
-        "name": "트랙터 서플라이",
-        "price": 36.15,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 443,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "WAT",
-        "name": "워터스",
-        "price": 480.07,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 444,
+        "rank": 446,
         "pattern": "망치형",
         "desc": "하락 추세에서 바닥 반전 신호"
       },
       {
         "ticker": "WRB",
         "name": "WR 버클리",
-        "price": 74.79,
-        "change": 0.0,
+        "price": 74.6,
+        "change": -0.25,
         "tier": 5,
         "rank": 449,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "IFF",
-        "name": "인터내셔널 플레이버스 앤 프래그런스",
-        "price": 78.42,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 452,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "CARR",
-        "name": "캐리어 글로벌",
-        "price": 49.4,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 453,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "DE",
-        "name": "디어 앤드 컴퍼니",
-        "price": 627.68,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 457,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "ROK",
-        "name": "로크웰 오토메이션",
-        "price": 398.02,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 458,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "PRU",
-        "name": "푸르덴셜 파이낸셜",
-        "price": 111.02,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 462,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "LITE",
-        "name": "Lumentum",
-        "price": 620.41,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 463,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "ETR",
-        "name": "엔터지",
-        "price": 105.57,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 464,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "BX",
-        "name": "블랙스톤",
-        "price": 113.42,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 466,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "ERIE",
-        "name": "이리 인뎀너티",
-        "price": 252.87,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 467,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "ROL",
-        "name": "롤린스",
-        "price": 38.77,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 469,
         "pattern": "망치형",
         "desc": "하락 추세에서 바닥 반전 신호"
       },
@@ -2637,80 +1014,20 @@
         "desc": "하락 추세에서 바닥 반전 신호"
       },
       {
-        "ticker": "EL",
-        "name": "에스티 로더",
-        "price": 101.13,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 472,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "ESS",
-        "name": "에섹스 프라퍼티 트러스트",
-        "price": 275.63,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 473,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "CPT",
-        "name": "캠던 프로퍼티 트러스트",
-        "price": 99.28,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 477,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "NWS",
-        "name": "뉴스 코퍼레이션 B",
-        "price": 30.01,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 479,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "MAA",
-        "name": "미드 아메리카 아파트먼트 커뮤니티스",
-        "price": 119.91,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 480,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "IP",
-        "name": "인터내셔널 페이퍼",
-        "price": 29.94,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 487,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
-      },
-      {
-        "ticker": "APO",
-        "name": "아폴로 글로벌 매니지먼트",
-        "price": 114.14,
-        "change": 0.0,
+        "ticker": "TSLA",
+        "name": "테슬라",
+        "price": 389.99,
+        "change": 0.63,
         "tier": 5,
         "rank": 493,
-        "pattern": "망치형",
-        "desc": "하락 추세에서 바닥 반전 신호"
+        "pattern": "상승 장악형",
+        "desc": "강력한 매수세로 추세 반전"
       },
       {
         "ticker": "FISV",
         "name": "파이서브",
-        "price": 48.39,
-        "change": 0.0,
+        "price": 47.99,
+        "change": -0.83,
         "tier": 5,
         "rank": 495,
         "pattern": "망치형",
@@ -2719,12 +1036,62 @@
     ],
     "candle_bearish": [
       {
+        "ticker": "HPE",
+        "name": "휴렛 패커드 엔터프라이즈",
+        "price": 48.69,
+        "change": -1.52,
+        "tier": 1,
+        "rank": 9,
+        "pattern": "하락 장악형",
+        "desc": "강력한 매도세로 추세 반전"
+      },
+      {
+        "ticker": "APA",
+        "name": "APA",
+        "price": 42.64,
+        "change": -0.72,
+        "tier": 1,
+        "rank": 15,
+        "pattern": "하락 장악형",
+        "desc": "강력한 매도세로 추세 반전"
+      },
+      {
         "ticker": "HAL",
         "name": "할리버턴",
-        "price": 31.3,
-        "change": 0.0,
+        "price": 31.12,
+        "change": -0.58,
         "tier": 2,
-        "rank": 81,
+        "rank": 78,
+        "pattern": "석별형",
+        "desc": "강력한 고점 반전 3봉 패턴"
+      },
+      {
+        "ticker": "TWLO",
+        "name": "Twilio",
+        "price": 174.38,
+        "change": -1.5,
+        "tier": 2,
+        "rank": 83,
+        "pattern": "하락 장악형",
+        "desc": "강력한 매도세로 추세 반전"
+      },
+      {
+        "ticker": "FOX",
+        "name": "폭스 B",
+        "price": 65.56,
+        "change": -1.07,
+        "tier": 3,
+        "rank": 140,
+        "pattern": "석별형",
+        "desc": "강력한 고점 반전 3봉 패턴"
+      },
+      {
+        "ticker": "UAL",
+        "name": "유나이티드 항공 홀딩스",
+        "price": 105.31,
+        "change": -4.21,
+        "tier": 3,
+        "rank": 156,
         "pattern": "석별형",
         "desc": "강력한 고점 반전 3봉 패턴"
       },
@@ -2739,44 +1106,185 @@
         "desc": "강력한 고점 반전 3봉 패턴"
       },
       {
-        "ticker": "ACN",
-        "name": "액센츄어",
-        "price": 231.25,
-        "change": 0.0,
+        "ticker": "HII",
+        "name": "헌팅턴 잉걸스 인더스트리스",
+        "price": 319.66,
+        "change": -1.07,
+        "tier": 3,
+        "rank": 224,
+        "pattern": "하락 장악형",
+        "desc": "강력한 매도세로 추세 반전"
+      },
+      {
+        "ticker": "MSI",
+        "name": "모토로라 솔루션즈",
+        "price": 565.59,
+        "change": -1.41,
+        "tier": 3,
+        "rank": 230,
+        "pattern": "석별형",
+        "desc": "강력한 고점 반전 3봉 패턴"
+      },
+      {
+        "ticker": "OKE",
+        "name": "원오크",
+        "price": 92.98,
+        "change": -2.02,
+        "tier": 3,
+        "rank": 234,
+        "pattern": "석별형",
+        "desc": "강력한 고점 반전 3봉 패턴"
+      },
+      {
+        "ticker": "NDAQ",
+        "name": "나스닥",
+        "price": 114.59,
+        "change": -0.89,
         "tier": 4,
-        "rank": 276,
-        "pattern": "유성형",
-        "desc": "상승 추세에서 고점 반전 신호"
+        "rank": 266,
+        "pattern": "하락 장악형",
+        "desc": "강력한 매도세로 추세 반전"
+      },
+      {
+        "ticker": "MAR",
+        "name": "메리어트 인터내셔널",
+        "price": 399.81,
+        "change": -2.1,
+        "tier": 4,
+        "rank": 269,
+        "pattern": "석별형",
+        "desc": "강력한 고점 반전 3봉 패턴"
+      },
+      {
+        "ticker": "MCK",
+        "name": "매케슨",
+        "price": 1093.0,
+        "change": -1.11,
+        "tier": 4,
+        "rank": 294,
+        "pattern": "석별형",
+        "desc": "강력한 고점 반전 3봉 패턴"
+      },
+      {
+        "ticker": "NTAP",
+        "name": "넷앱",
+        "price": 202.35,
+        "change": -1.8,
+        "tier": 4,
+        "rank": 327,
+        "pattern": "하락 장악형",
+        "desc": "강력한 매도세로 추세 반전"
+      },
+      {
+        "ticker": "TRGP",
+        "name": "타르가 리소시스",
+        "price": 311.31,
+        "change": -2.31,
+        "tier": 4,
+        "rank": 346,
+        "pattern": "석별형",
+        "desc": "강력한 고점 반전 3봉 패턴"
+      },
+      {
+        "ticker": "PGR",
+        "name": "프로그레시브",
+        "price": 230.18,
+        "change": -0.68,
+        "tier": 4,
+        "rank": 362,
+        "pattern": "석별형",
+        "desc": "강력한 고점 반전 3봉 패턴"
+      },
+      {
+        "ticker": "KMI",
+        "name": "킨더 모건",
+        "price": 33.37,
+        "change": -1.97,
+        "tier": 4,
+        "rank": 366,
+        "pattern": "하락 장악형",
+        "desc": "강력한 매도세로 추세 반전"
       },
       {
         "ticker": "RSG",
         "name": "리퍼블릭 서비스",
-        "price": 251.16,
-        "change": 0.0,
+        "price": 250.05,
+        "change": -0.44,
         "tier": 4,
         "rank": 371,
+        "pattern": "하락 장악형",
+        "desc": "강력한 매도세로 추세 반전"
+      },
+      {
+        "ticker": "VRSN",
+        "name": "베리사인",
+        "price": 349.98,
+        "change": -0.42,
+        "tier": 5,
+        "rank": 399,
+        "pattern": "하락 장악형",
+        "desc": "강력한 매도세로 추세 반전"
+      },
+      {
+        "ticker": "TPL",
+        "name": "텍사스 퍼시픽 랜드",
+        "price": 275.18,
+        "change": -1.92,
+        "tier": 5,
+        "rank": 408,
+        "pattern": "하락 장악형",
+        "desc": "강력한 매도세로 추세 반전"
+      },
+      {
+        "ticker": "CMG",
+        "name": "치폴레 멕시칸 그릴",
+        "price": 36.7,
+        "change": -1.48,
+        "tier": 5,
+        "rank": 426,
         "pattern": "석별형",
         "desc": "강력한 고점 반전 3봉 패턴"
+      },
+      {
+        "ticker": "HCA",
+        "name": "HCA 헬스케어",
+        "price": 508.76,
+        "change": -0.67,
+        "tier": 5,
+        "rank": 447,
+        "pattern": "석별형",
+        "desc": "강력한 고점 반전 3봉 패턴"
+      },
+      {
+        "ticker": "PANW",
+        "name": "팔로알토 네트웍스",
+        "price": 514.17,
+        "change": -1.67,
+        "tier": 5,
+        "rank": 452,
+        "pattern": "하락 장악형",
+        "desc": "강력한 매도세로 추세 반전"
+      },
+      {
+        "ticker": "CRWD",
+        "name": "크라우드스트라이크 홀딩스",
+        "price": 269.57,
+        "change": -0.93,
+        "tier": 5,
+        "rank": 485,
+        "pattern": "하락 장악형",
+        "desc": "강력한 매도세로 추세 반전"
       }
     ],
     "volume_spike": [
       {
         "ticker": "MU",
         "name": "마이크론 테크놀로지",
-        "price": 698.22,
-        "change": 0.0,
+        "price": 680.03,
+        "change": -2.61,
         "tier": 1,
         "rank": 1,
-        "score": 4.2
-      },
-      {
-        "ticker": "CF",
-        "name": "CF 인더스트리스 홀딩스",
-        "price": 110.05,
-        "change": 0.0,
-        "tier": 1,
-        "rank": 2,
-        "score": 4.0
+        "score": 4.3
       },
       {
         "ticker": "CTRA",
@@ -2790,8 +1298,8 @@
       {
         "ticker": "EOG",
         "name": "EOG 리소시스",
-        "price": 149.46,
-        "change": 0.0,
+        "price": 149.2,
+        "change": -0.17,
         "tier": 1,
         "rank": 4,
         "score": 4.8
@@ -2799,80 +1307,89 @@
       {
         "ticker": "OXY",
         "name": "옥시덴탈 페트롤리움",
-        "price": 52.84,
-        "change": 0.0,
+        "price": 53.13,
+        "change": 0.55,
         "tier": 1,
         "rank": 8,
-        "score": 4.7
+        "score": 4.8
       },
       {
-        "ticker": "ADM",
-        "name": "아처 대니얼스 미들랜드",
-        "price": 62.02,
-        "change": 0.0,
+        "ticker": "STLD",
+        "name": "스틸 다이내믹스",
+        "price": 222.26,
+        "change": -0.55,
         "tier": 1,
-        "rank": 13,
-        "score": 4.6
+        "rank": 12,
+        "score": 4.2
+      },
+      {
+        "ticker": "MAS",
+        "name": "매스코",
+        "price": 74.57,
+        "change": -2.31,
+        "tier": 1,
+        "rank": 14,
+        "score": 4.5
       },
       {
         "ticker": "APA",
         "name": "APA",
-        "price": 42.95,
-        "change": 0.0,
+        "price": 42.64,
+        "change": -0.72,
         "tier": 1,
         "rank": 15,
         "score": 4.5
       },
       {
-        "ticker": "MAS",
-        "name": "매스코",
-        "price": 76.33,
-        "change": 0.0,
+        "ticker": "SWK",
+        "name": "스탠리 블랙 앤드 데커",
+        "price": 96.9,
+        "change": -2.48,
         "tier": 1,
         "rank": 16,
         "score": 4.5
       },
       {
-        "ticker": "SWK",
-        "name": "스탠리 블랙 앤드 데커",
-        "price": 99.36,
-        "change": 0.0,
+        "ticker": "ADM",
+        "name": "아처 대니얼스 미들랜드",
+        "price": 62.85,
+        "change": 1.34,
         "tier": 1,
-        "rank": 18,
+        "rank": 17,
         "score": 4.6
-      },
-      {
-        "ticker": "CVX",
-        "name": "셰브론",
-        "price": 213.12,
-        "change": 0.0,
-        "tier": 1,
-        "rank": 19,
-        "score": 4.9
       },
       {
         "ticker": "DVN",
         "name": "데번 에너지",
-        "price": 44.03,
-        "change": 0.0,
+        "price": 44.02,
+        "change": -0.02,
         "tier": 1,
-        "rank": 21,
+        "rank": 19,
         "score": 4.8
+      },
+      {
+        "ticker": "CVX",
+        "name": "셰브론",
+        "price": 215.87,
+        "change": 1.29,
+        "tier": 1,
+        "rank": 22,
+        "score": 4.9
       },
       {
         "ticker": "KIM",
         "name": "킴코 리얼티",
-        "price": 24.81,
-        "change": 0.0,
+        "price": 24.43,
+        "change": -1.53,
         "tier": 1,
-        "rank": 24,
+        "rank": 23,
         "score": 4.2
       },
       {
         "ticker": "GEN",
         "name": "젠 디지털",
-        "price": 34.86,
-        "change": 0.0,
+        "price": 34.59,
+        "change": -0.77,
         "tier": 2,
         "rank": 26,
         "score": 4.4
@@ -2880,242 +1397,251 @@
       {
         "ticker": "LUV",
         "name": "사우스웨스트 항공",
-        "price": 43.76,
-        "change": 0.0,
+        "price": 42.09,
+        "change": -3.82,
         "tier": 2,
-        "rank": 34,
+        "rank": 28,
         "score": 4.5
       },
       {
         "ticker": "ALLE",
         "name": "얼리젼",
-        "price": 182.42,
-        "change": 0.0,
+        "price": 180.2,
+        "change": -1.22,
         "tier": 2,
-        "rank": 36,
-        "score": 4.2
-      },
-      {
-        "ticker": "COP",
-        "name": "코노코필립스",
-        "price": 138.39,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 40,
-        "score": 4.7
+        "rank": 35,
+        "score": 4.1
       },
       {
         "ticker": "SPG",
         "name": "사이먼 프로퍼티 그룹",
-        "price": 221.99,
-        "change": 0.0,
+        "price": 218.4,
+        "change": -1.62,
         "tier": 2,
         "rank": 41,
         "score": 4.3
       },
       {
+        "ticker": "COP",
+        "name": "코노코필립스",
+        "price": 139.42,
+        "change": 0.74,
+        "tier": 2,
+        "rank": 44,
+        "score": 4.8
+      },
+      {
         "ticker": "VICI",
         "name": "비치 프라퍼티스",
-        "price": 23.55,
-        "change": 0.0,
+        "price": 23.23,
+        "change": -1.36,
         "tier": 2,
-        "rank": 47,
+        "rank": 48,
+        "score": 4.0
+      },
+      {
+        "ticker": "OMC",
+        "name": "옴니콤 그룹",
+        "price": 89.82,
+        "change": -1.92,
+        "tier": 2,
+        "rank": 50,
+        "score": 5.0
+      },
+      {
+        "ticker": "REGN",
+        "name": "리제네론 파마슈티컬스",
+        "price": 1026.73,
+        "change": -1.11,
+        "tier": 2,
+        "rank": 53,
         "score": 4.1
       },
       {
         "ticker": "META",
         "name": "메타 플랫폼스(페이스북)",
-        "price": 705.19,
-        "change": 0.0,
+        "price": 703.13,
+        "change": -0.29,
         "tier": 2,
-        "rank": 49,
-        "score": 4.3
-      },
-      {
-        "ticker": "XEL",
-        "name": "엑셀 에너지",
-        "price": 78.84,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 51,
-        "score": 4.0
-      },
-      {
-        "ticker": "REGN",
-        "name": "리제네론 파마슈티컬스",
-        "price": 1038.25,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 53,
+        "rank": 56,
         "score": 4.2
       },
       {
         "ticker": "LYB",
         "name": "라이온델바젤 인더스트리스",
-        "price": 46.95,
-        "change": 0.0,
+        "price": 47.43,
+        "change": 1.02,
         "tier": 2,
-        "rank": 57,
+        "rank": 58,
         "score": 4.6
-      },
-      {
-        "ticker": "OMC",
-        "name": "옴니콤 그룹",
-        "price": 91.58,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 59,
-        "score": 5.0
       },
       {
         "ticker": "ULTA",
         "name": "올타 뷰티",
-        "price": 590.36,
-        "change": 0.0,
+        "price": 583.54,
+        "change": -1.16,
         "tier": 2,
-        "rank": 62,
+        "rank": 61,
         "score": 4.4
-      },
-      {
-        "ticker": "TPR",
-        "name": "테피스트리",
-        "price": 132.41,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 64,
-        "score": 4.1
       },
       {
         "ticker": "FANG",
         "name": "다이아몬드백 에너지",
-        "price": 174.69,
-        "change": 0.0,
+        "price": 174.43,
+        "change": -0.15,
         "tier": 2,
-        "rank": 66,
+        "rank": 67,
         "score": 4.7
+      },
+      {
+        "ticker": "TPR",
+        "name": "테피스트리",
+        "price": 132.15,
+        "change": -0.2,
+        "tier": 2,
+        "rank": 72,
+        "score": 4.1
       },
       {
         "ticker": "PNC",
         "name": "PNC 파이낸셜 서비시스 그룹",
-        "price": 200.42,
-        "change": 0.0,
+        "price": 199.65,
+        "change": -0.38,
         "tier": 2,
-        "rank": 71,
+        "rank": 74,
         "score": 4.6
       },
       {
         "ticker": "MTB",
         "name": "M&T 뱅크",
-        "price": 189.06,
-        "change": 0.0,
+        "price": 188.63,
+        "change": -0.23,
         "tier": 2,
-        "rank": 74,
+        "rank": 76,
         "score": 4.1
       },
       {
         "ticker": "HAL",
         "name": "할리버턴",
-        "price": 31.3,
-        "change": 0.0,
+        "price": 31.12,
+        "change": -0.58,
         "tier": 2,
-        "rank": 81,
+        "rank": 78,
         "score": 4.6
       },
       {
         "ticker": "INVH",
         "name": "인비테이션 홈즈",
-        "price": 27.28,
-        "change": 0.0,
+        "price": 26.93,
+        "change": -1.28,
         "tier": 2,
-        "rank": 91,
+        "rank": 89,
         "score": 4.4
+      },
+      {
+        "ticker": "USB",
+        "name": "US 뱅코프",
+        "price": 51.65,
+        "change": -1.82,
+        "tier": 2,
+        "rank": 96,
+        "score": 4.1
       },
       {
         "ticker": "BG",
         "name": "번지 글로벌",
-        "price": 87.88,
-        "change": 0.0,
-        "tier": 2,
-        "rank": 98,
+        "price": 91.16,
+        "change": 3.73,
+        "tier": 3,
+        "rank": 102,
         "score": 4.3
       },
       {
         "ticker": "XOM",
         "name": "엑슨 모빌",
-        "price": 161.81,
-        "change": 0.0,
+        "price": 163.73,
+        "change": 1.19,
         "tier": 3,
-        "rank": 101,
+        "rank": 108,
         "score": 4.9
-      },
-      {
-        "ticker": "USB",
-        "name": "US 뱅코프",
-        "price": 52.61,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 103,
-        "score": 4.0
       },
       {
         "ticker": "FRT",
         "name": "페더럴 리얼티 인베스트먼트 트러스트",
-        "price": 109.41,
-        "change": 0.0,
+        "price": 107.66,
+        "change": -1.6,
         "tier": 3,
-        "rank": 112,
+        "rank": 111,
         "score": 4.1
       },
       {
         "ticker": "MA",
         "name": "마스터카드",
-        "price": 676.52,
-        "change": 0.0,
+        "price": 663.6,
+        "change": -1.91,
         "tier": 3,
-        "rank": 113,
+        "rank": 114,
         "score": 4.8
-      },
-      {
-        "ticker": "O",
-        "name": "리얼티 인컴",
-        "price": 58.91,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 118,
-        "score": 4.0
-      },
-      {
-        "ticker": "DAL",
-        "name": "델타 항공",
-        "price": 84.47,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 125,
-        "score": 4.7
       },
       {
         "ticker": "CCL",
         "name": "카니발",
-        "price": 30.23,
-        "change": 0.0,
+        "price": 29.02,
+        "change": -4.0,
         "tier": 3,
-        "rank": 127,
+        "rank": 120,
         "score": 4.5
       },
       {
-        "ticker": "FOXA",
-        "name": "폭스 A",
-        "price": 74.18,
-        "change": 0.0,
+        "ticker": "DAL",
+        "name": "델타 항공",
+        "price": 81.71,
+        "change": -3.27,
         "tier": 3,
-        "rank": 132,
-        "score": 4.9
+        "rank": 122,
+        "score": 4.7
+      },
+      {
+        "ticker": "SYK",
+        "name": "스트라이커",
+        "price": 289.61,
+        "change": -0.96,
+        "tier": 3,
+        "rank": 128,
+        "score": 4.0
       },
       {
         "ticker": "V",
         "name": "비자",
-        "price": 443.11,
-        "change": 0.0,
+        "price": 434.24,
+        "change": -2.0,
+        "tier": 3,
+        "rank": 130,
+        "score": 4.7
+      },
+      {
+        "ticker": "NCLH",
+        "name": "노르웨이지안 크루즈 라인 홀딩스",
+        "price": 17.06,
+        "change": -5.06,
+        "tier": 3,
+        "rank": 134,
+        "score": 4.6
+      },
+      {
+        "ticker": "FOXA",
+        "name": "폭스 A",
+        "price": 73.55,
+        "change": -0.85,
+        "tier": 3,
+        "rank": 135,
+        "score": 4.9
+      },
+      {
+        "ticker": "RDDT",
+        "name": "Reddit",
+        "price": 104.87,
+        "change": -2.53,
         "tier": 3,
         "rank": 136,
         "score": 4.8
@@ -3130,39 +1656,12 @@
         "score": 5.0
       },
       {
-        "ticker": "GDDY",
-        "name": "고대디",
-        "price": 105.48,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 141,
-        "score": 4.0
-      },
-      {
-        "ticker": "RDDT",
-        "name": "Reddit",
-        "price": 107.59,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 144,
-        "score": 4.8
-      },
-      {
-        "ticker": "FCX",
-        "name": "프리포트 맥모란",
-        "price": 50.03,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 147,
-        "score": 5.0
-      },
-      {
         "ticker": "FOX",
         "name": "폭스 B",
-        "price": 66.27,
-        "change": 0.0,
+        "price": 65.56,
+        "change": -1.07,
         "tier": 3,
-        "rank": 149,
+        "rank": 140,
         "score": 5.0
       },
       {
@@ -3175,13 +1674,13 @@
         "score": 5.0
       },
       {
-        "ticker": "EXE",
-        "name": "익스팬드 에너지",
-        "price": 82.53,
-        "change": 0.0,
+        "ticker": "UAL",
+        "name": "유나이티드 항공 홀딩스",
+        "price": 105.31,
+        "change": -4.21,
         "tier": 3,
-        "rank": 164,
-        "score": 4.4
+        "rank": 156,
+        "score": 4.0
       },
       {
         "ticker": "EQR",
@@ -3193,58 +1692,58 @@
         "score": 5.0
       },
       {
-        "ticker": "UAL",
-        "name": "유나이티드 항공 홀딩스",
-        "price": 109.94,
-        "change": 0.0,
+        "ticker": "EXE",
+        "name": "익스팬드 에너지",
+        "price": 82.69,
+        "change": 0.19,
         "tier": 3,
-        "rank": 168,
-        "score": 4.0
+        "rank": 166,
+        "score": 4.4
+      },
+      {
+        "ticker": "DOC",
+        "name": "헬스피크 프로퍼티스",
+        "price": 20.08,
+        "change": -2.29,
+        "tier": 3,
+        "rank": 170,
+        "score": 4.3
+      },
+      {
+        "ticker": "FCX",
+        "name": "프리포트 맥모란",
+        "price": 56.3,
+        "change": 12.53,
+        "tier": 3,
+        "rank": 181,
+        "score": 5.0
       },
       {
         "ticker": "AFL",
         "name": "애플랙",
-        "price": 116.71,
-        "change": 0.0,
+        "price": 116.69,
+        "change": -0.02,
         "tier": 3,
-        "rank": 173,
-        "score": 4.1
-      },
-      {
-        "ticker": "NCLH",
-        "name": "노르웨이지안 크루즈 라인 홀딩스",
-        "price": 17.97,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 175,
-        "score": 4.6
+        "rank": 182,
+        "score": 4.0
       },
       {
         "ticker": "IRM",
         "name": "아이언 마운틴",
-        "price": 114.96,
-        "change": 0.0,
+        "price": 112.72,
+        "change": -1.95,
         "tier": 3,
-        "rank": 197,
+        "rank": 190,
         "score": 4.4
       },
       {
         "ticker": "ADBE",
         "name": "어도비",
-        "price": 201.79,
-        "change": 0.0,
+        "price": 202.2,
+        "change": 0.2,
         "tier": 3,
-        "rank": 203,
+        "rank": 213,
         "score": 4.1
-      },
-      {
-        "ticker": "ADP",
-        "name": "오토매틱 데이터 프로세싱",
-        "price": 321.51,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 217,
-        "score": 4.7
       },
       {
         "ticker": "KVUE",
@@ -3256,6 +1755,15 @@
         "score": 5.0
       },
       {
+        "ticker": "ADP",
+        "name": "오토매틱 데이터 프로세싱",
+        "price": 317.76,
+        "change": -1.17,
+        "tier": 3,
+        "rank": 220,
+        "score": 4.7
+      },
+      {
         "ticker": "AVB",
         "name": "아발론베이 커뮤니티스",
         "price": 184.06,
@@ -3265,49 +1773,49 @@
         "score": 5.0
       },
       {
-        "ticker": "CHRW",
-        "name": "CH 로빈슨 월드와이드",
-        "price": 145.42,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 229,
-        "score": 4.6
-      },
-      {
         "ticker": "MSI",
         "name": "모토로라 솔루션즈",
-        "price": 573.65,
-        "change": 0.0,
+        "price": 565.59,
+        "change": -1.41,
         "tier": 3,
-        "rank": 231,
+        "rank": 230,
         "score": 4.3
+      },
+      {
+        "ticker": "OKE",
+        "name": "원오크",
+        "price": 92.98,
+        "change": -2.02,
+        "tier": 3,
+        "rank": 234,
+        "score": 4.9
       },
       {
         "ticker": "FLEX",
         "name": "Flex Ltd.",
-        "price": 85.99,
-        "change": 0.0,
+        "price": 85.97,
+        "change": -0.02,
         "tier": 3,
         "rank": 236,
         "score": 4.5
       },
       {
-        "ticker": "ECHO",
-        "name": "EchoStar",
-        "price": 99.52,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 242,
-        "score": 4.8
-      },
-      {
         "ticker": "IBKR",
         "name": "인터랙티브 브로커스 그룹",
-        "price": 80.19,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 250,
+        "price": 77.57,
+        "change": -3.27,
+        "tier": 3,
+        "rank": 240,
         "score": 4.0
+      },
+      {
+        "ticker": "ECHO",
+        "name": "EchoStar",
+        "price": 98.9,
+        "change": -0.62,
+        "tier": 3,
+        "rank": 247,
+        "score": 4.7
       },
       {
         "ticker": "AES",
@@ -3319,93 +1827,102 @@
         "score": 5.0
       },
       {
-        "ticker": "OKE",
-        "name": "원오크",
-        "price": 94.9,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 252,
-        "score": 4.9
-      },
-      {
         "ticker": "CSCO",
         "name": "시스코 시스템즈",
-        "price": 137.38,
-        "change": 0.0,
+        "price": 134.31,
+        "change": -2.23,
         "tier": 4,
-        "rank": 254,
+        "rank": 252,
         "score": 4.6
       },
       {
         "ticker": "CHTR",
         "name": "차터 커뮤니케이션스",
-        "price": 179.2,
-        "change": 0.0,
+        "price": 177.66,
+        "change": -0.86,
         "tier": 4,
-        "rank": 256,
+        "rank": 255,
         "score": 4.8
       },
       {
-        "ticker": "CPRT",
-        "name": "코파트",
-        "price": 33.66,
-        "change": 0.0,
+        "ticker": "LYV",
+        "name": "라이브 네이션 엔터테인먼트",
+        "price": 186.73,
+        "change": -3.34,
         "tier": 4,
-        "rank": 262,
+        "rank": 258,
+        "score": 4.9
+      },
+      {
+        "ticker": "CHRW",
+        "name": "CH 로빈슨 월드와이드",
+        "price": 150.23,
+        "change": 3.31,
+        "tier": 4,
+        "rank": 259,
+        "score": 4.6
+      },
+      {
+        "ticker": "BDX",
+        "name": "벡톤 디킨슨",
+        "price": 211.2,
+        "change": -1.19,
+        "tier": 4,
+        "rank": 264,
         "score": 4.3
       },
       {
         "ticker": "MRSH",
         "name": "마시 앤드 맥레넌",
-        "price": 213.24,
-        "change": 0.0,
+        "price": 211.67,
+        "change": -0.74,
         "tier": 4,
-        "rank": 267,
+        "rank": 265,
         "score": 4.7
-      },
-      {
-        "ticker": "BDX",
-        "name": "벡톤 디킨슨",
-        "price": 213.74,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 268,
-        "score": 4.3
       },
       {
         "ticker": "PLD",
         "name": "프로로지스",
-        "price": 129.58,
-        "change": 0.0,
+        "price": 127.84,
+        "change": -1.34,
         "tier": 4,
         "rank": 273,
         "score": 4.2
       },
       {
-        "ticker": "LYV",
-        "name": "라이브 네이션 엔터테인먼트",
-        "price": 193.19,
-        "change": 0.0,
+        "ticker": "CPRT",
+        "name": "코파트",
+        "price": 33.93,
+        "change": 0.8,
         "tier": 4,
-        "rank": 287,
-        "score": 4.9
+        "rank": 282,
+        "score": 4.3
       },
       {
         "ticker": "GLW",
         "name": "코닝",
-        "price": 104.44,
-        "change": 0.0,
+        "price": 102.44,
+        "change": -1.91,
         "tier": 4,
-        "rank": 289,
+        "rank": 288,
         "score": 4.4
       },
       {
         "ticker": "MCK",
         "name": "매케슨",
-        "price": 1105.25,
-        "change": 0.0,
+        "price": 1093.0,
+        "change": -1.11,
         "tier": 4,
-        "rank": 295,
+        "rank": 294,
+        "score": 4.5
+      },
+      {
+        "ticker": "WELL",
+        "name": "웰타워",
+        "price": 257.01,
+        "change": -1.8,
+        "tier": 4,
+        "rank": 299,
         "score": 4.5
       },
       {
@@ -3429,65 +1946,74 @@
       {
         "ticker": "FTNT",
         "name": "포티넷",
-        "price": 214.82,
-        "change": 0.0,
+        "price": 213.67,
+        "change": -0.54,
         "tier": 4,
         "rank": 302,
         "score": 4.3
       },
       {
-        "ticker": "WELL",
-        "name": "웰타워",
-        "price": 261.72,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 305,
-        "score": 4.5
-      },
-      {
         "ticker": "DHI",
         "name": "D R 호튼",
-        "price": 127.09,
-        "change": 0.0,
+        "price": 124.84,
+        "change": -1.77,
         "tier": 4,
-        "rank": 317,
-        "score": 4.5
+        "rank": 316,
+        "score": 4.6
       },
       {
         "ticker": "PYPL",
         "name": "페이팔 홀딩스",
-        "price": 55.84,
-        "change": 0.0,
+        "price": 54.48,
+        "change": -2.44,
         "tier": 4,
-        "rank": 322,
+        "rank": 317,
         "score": 4.6
       },
       {
         "ticker": "DDOG",
         "name": "데이터독",
-        "price": 202.44,
-        "change": 0.0,
+        "price": 200.73,
+        "change": -0.84,
         "tier": 4,
-        "rank": 327,
+        "rank": 328,
         "score": 4.8
       },
       {
         "ticker": "EQT",
         "name": "EQT",
-        "price": 47.06,
-        "change": 0.0,
+        "price": 46.98,
+        "change": -0.17,
         "tier": 4,
-        "rank": 341,
+        "rank": 336,
         "score": 4.7
+      },
+      {
+        "ticker": "TRGP",
+        "name": "타르가 리소시스",
+        "price": 311.31,
+        "change": -2.31,
+        "tier": 4,
+        "rank": 346,
+        "score": 4.9
       },
       {
         "ticker": "GIS",
         "name": "제너럴 밀스",
-        "price": 30.18,
-        "change": 0.0,
+        "price": 30.14,
+        "change": -0.13,
         "tier": 4,
-        "rank": 347,
+        "rank": 355,
         "score": 4.5
+      },
+      {
+        "ticker": "TKO",
+        "name": "TKO 그룹 홀딩스",
+        "price": 220.12,
+        "change": -1.89,
+        "tier": 4,
+        "rank": 356,
+        "score": 4.9
       },
       {
         "ticker": "BF.B",
@@ -3495,86 +2021,86 @@
         "price": 26.98,
         "change": 0.0,
         "tier": 4,
-        "rank": 354,
+        "rank": 358,
         "score": 4.2
-      },
-      {
-        "ticker": "TRGP",
-        "name": "타르가 리소시스",
-        "price": 318.68,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 356,
-        "score": 4.9
-      },
-      {
-        "ticker": "TKO",
-        "name": "TKO 그룹 홀딩스",
-        "price": 224.36,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 357,
-        "score": 4.9
       },
       {
         "ticker": "L",
         "name": "로우스",
-        "price": 105.68,
-        "change": 0.0,
+        "price": 105.41,
+        "change": -0.26,
         "tier": 4,
-        "rank": 361,
+        "rank": 360,
         "score": 4.1
       },
       {
         "ticker": "SRE",
         "name": "셈프라",
-        "price": 77.88,
-        "change": 0.0,
+        "price": 76.54,
+        "change": -1.72,
         "tier": 4,
-        "rank": 366,
-        "score": 4.1
-      },
-      {
-        "ticker": "SLB",
-        "name": "슐럼버거",
-        "price": 47.07,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 370,
-        "score": 4.9
+        "rank": 365,
+        "score": 4.0
       },
       {
         "ticker": "KMI",
         "name": "킨더 모건",
-        "price": 34.04,
-        "change": 0.0,
+        "price": 33.37,
+        "change": -1.97,
+        "tier": 4,
+        "rank": 366,
+        "score": 4.9
+      },
+      {
+        "ticker": "SLB",
+        "name": "슐럼버거",
+        "price": 46.65,
+        "change": -0.89,
         "tier": 4,
         "rank": 372,
         "score": 4.9
       },
       {
+        "ticker": "NWSA",
+        "name": "뉴스 코퍼레이션 A",
+        "price": 26.12,
+        "change": -0.99,
+        "tier": 4,
+        "rank": 375,
+        "score": 5.0
+      },
+      {
+        "ticker": "DASH",
+        "name": "도어대시",
+        "price": 173.28,
+        "change": 0.53,
+        "tier": 4,
+        "rank": 376,
+        "score": 4.0
+      },
+      {
         "ticker": "PEG",
         "name": "퍼블릭 서비스 엔터프라이즈 그룹",
-        "price": 74.22,
-        "change": 0.0,
+        "price": 73.6,
+        "change": -0.84,
         "tier": 4,
-        "rank": 374,
+        "rank": 377,
         "score": 4.4
       },
       {
-        "ticker": "NWSA",
-        "name": "뉴스 코퍼레이션 A",
-        "price": 26.38,
-        "change": 0.0,
+        "ticker": "GE",
+        "name": "제너럴 일렉트릭 에어로스페이스",
+        "price": 340.96,
+        "change": -2.98,
         "tier": 4,
-        "rank": 377,
-        "score": 5.0
+        "rank": 378,
+        "score": 4.2
       },
       {
         "ticker": "NVR",
         "name": "NVR",
-        "price": 4703.87,
-        "change": 0.0,
+        "price": 4663.01,
+        "change": -0.87,
         "tier": 4,
         "rank": 381,
         "score": 4.5
@@ -3582,119 +2108,110 @@
       {
         "ticker": "ALB",
         "name": "알버말",
-        "price": 79.56,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 392,
+        "price": 81.12,
+        "change": 1.96,
+        "tier": 5,
+        "rank": 397,
         "score": 4.2
-      },
-      {
-        "ticker": "GE",
-        "name": "제너럴 일렉트릭 에어로스페이스",
-        "price": 351.43,
-        "change": 0.0,
-        "tier": 4,
-        "rank": 395,
-        "score": 4.1
       },
       {
         "ticker": "MS",
         "name": "모간 스탠리",
-        "price": 164.37,
-        "change": 0.0,
+        "price": 163.47,
+        "change": -0.55,
         "tier": 5,
         "rank": 401,
+        "score": 4.1
+      },
+      {
+        "ticker": "TPL",
+        "name": "텍사스 퍼시픽 랜드",
+        "price": 275.18,
+        "change": -1.92,
+        "tier": 5,
+        "rank": 408,
+        "score": 4.8
+      },
+      {
+        "ticker": "BXP",
+        "name": "보스턴 프로퍼티스",
+        "price": 60.77,
+        "change": -2.89,
+        "tier": 5,
+        "rank": 410,
         "score": 4.2
       },
       {
         "ticker": "ABT",
         "name": "애보트",
-        "price": 111.44,
-        "change": 0.0,
+        "price": 110.01,
+        "change": -1.28,
         "tier": 5,
-        "rank": 412,
-        "score": 4.3
-      },
-      {
-        "ticker": "TPL",
-        "name": "텍사스 퍼시픽 랜드",
-        "price": 280.57,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 416,
-        "score": 4.8
+        "rank": 411,
+        "score": 4.2
       },
       {
         "ticker": "BKR",
         "name": "베이커 휴즈",
-        "price": 48.58,
-        "change": 0.0,
+        "price": 47.83,
+        "change": -1.54,
         "tier": 5,
-        "rank": 418,
+        "rank": 419,
         "score": 4.8
       },
       {
         "ticker": "FFIV",
         "name": "F5",
-        "price": 465.82,
-        "change": 0.0,
+        "price": 466.28,
+        "change": 0.1,
         "tier": 5,
         "rank": 423,
         "score": 4.4
       },
       {
-        "ticker": "BXP",
-        "name": "보스턴 프로퍼티스",
-        "price": 62.58,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 424,
-        "score": 4.2
-      },
-      {
         "ticker": "UBER",
         "name": "우버 테크놀로지스",
-        "price": 58.27,
-        "change": 0.0,
+        "price": 58.37,
+        "change": 0.17,
         "tier": 5,
-        "rank": 434,
+        "rank": 433,
         "score": 4.7
       },
       {
         "ticker": "GPC",
         "name": "제뉴인 파츠",
-        "price": 118.06,
-        "change": 0.0,
+        "price": 116.59,
+        "change": -1.25,
         "tier": 5,
-        "rank": 442,
-        "score": 4.1
-      },
-      {
-        "ticker": "BA",
-        "name": "보잉",
-        "price": 160.59,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 447,
+        "rank": 443,
         "score": 4.0
-      },
-      {
-        "ticker": "PANW",
-        "name": "팔로알토 네트웍스",
-        "price": 522.92,
-        "change": 0.0,
-        "tier": 5,
-        "rank": 451,
-        "score": 4.3
       },
       {
         "ticker": "CARR",
         "name": "캐리어 글로벌",
-        "price": 49.4,
-        "change": 0.0,
+        "price": 47.41,
+        "change": -4.03,
         "tier": 5,
-        "rank": 453,
+        "rank": 445,
         "score": 4.9
+      },
+      {
+        "ticker": "BA",
+        "name": "보잉",
+        "price": 158.98,
+        "change": -1.0,
+        "tier": 5,
+        "rank": 448,
+        "score": 4.1
+      },
+      {
+        "ticker": "PANW",
+        "name": "팔로알토 네트웍스",
+        "price": 514.17,
+        "change": -1.67,
+        "tier": 5,
+        "rank": 452,
+        "score": 4.3
       },
       {
         "ticker": "CAG",
@@ -3708,10 +2225,10 @@
       {
         "ticker": "NKE",
         "name": "나이키",
-        "price": 32.47,
-        "change": 0.0,
+        "price": 32.44,
+        "change": -0.09,
         "tier": 5,
-        "rank": 455,
+        "rank": 459,
         "score": 4.0
       },
       {
@@ -3753,17 +2270,17 @@
       {
         "ticker": "NWS",
         "name": "뉴스 코퍼레이션 B",
-        "price": 30.01,
-        "change": 0.0,
+        "price": 29.61,
+        "change": -1.33,
         "tier": 5,
-        "rank": 479,
+        "rank": 480,
         "score": 5.0
       },
       {
         "ticker": "COIN",
         "name": "코인베이스",
-        "price": 93.3,
-        "change": 0.0,
+        "price": 94.46,
+        "change": 1.24,
         "tier": 5,
         "rank": 481,
         "score": 4.4
@@ -3771,8 +2288,8 @@
       {
         "ticker": "NOW",
         "name": "서비스나우",
-        "price": 81.02,
-        "change": 0.0,
+        "price": 81.63,
+        "change": 0.75,
         "tier": 5,
         "rank": 482,
         "score": 4.6
@@ -3780,20 +2297,20 @@
       {
         "ticker": "LEN",
         "name": "레나",
-        "price": 60.63,
-        "change": 0.0,
+        "price": 60.54,
+        "change": -0.15,
         "tier": 5,
-        "rank": 483,
+        "rank": 484,
         "score": 4.4
       },
       {
         "ticker": "CRWD",
         "name": "크라우드스트라이크 홀딩스",
-        "price": 272.1,
-        "change": 0.0,
+        "price": 269.57,
+        "change": -0.93,
         "tier": 5,
         "rank": 485,
-        "score": 4.3
+        "score": 4.2
       },
       {
         "ticker": "PSKY",
@@ -3816,8 +2333,8 @@
       {
         "ticker": "TTWO",
         "name": "테이크 투 인터랙티브 소프트웨어",
-        "price": 205.78,
-        "change": 0.0,
+        "price": 204.85,
+        "change": -0.45,
         "tier": 5,
         "rank": 489,
         "score": 4.7
@@ -3834,8 +2351,8 @@
       {
         "ticker": "SKYD",
         "name": "Skydance Corporation",
-        "price": 8.13,
-        "change": 0.0,
+        "price": 8.03,
+        "change": -1.23,
         "tier": 5,
         "rank": 490,
         "score": 4.7
@@ -3843,14 +2360,23 @@
       {
         "ticker": "FISV",
         "name": "파이서브",
-        "price": 48.39,
-        "change": 0.0,
+        "price": 47.99,
+        "change": -0.83,
         "tier": 5,
         "rank": 495,
-        "score": 4.2
+        "score": 4.3
       }
     ],
-    "price_surge": [],
+    "price_surge": [
+      {
+        "ticker": "FCX",
+        "name": "프리포트 맥모란",
+        "price": 56.3,
+        "change": 12.53,
+        "tier": 3,
+        "rank": 181
+      }
+    ],
     "price_plunge": [
       {
         "ticker": "CTRA",
@@ -3859,6 +2385,14 @@
         "change": -8.62,
         "tier": 1,
         "rank": 4
+      },
+      {
+        "ticker": "NCLH",
+        "name": "노르웨이지안 크루즈 라인 홀딩스",
+        "price": 17.06,
+        "change": -5.06,
+        "tier": 3,
+        "rank": 134
       },
       {
         "ticker": "PAYC",
@@ -3882,54 +2416,54 @@
       {
         "ticker": "FRT",
         "name": "페더럴 리얼티 인베스트먼트 트러스트",
-        "price": 109.41,
-        "change": 0.0,
+        "price": 107.66,
+        "change": -1.6,
         "tier": 3,
-        "rank": 112,
+        "rank": 111,
         "date": "2027-01-04",
         "d_day": 3,
-        "yield": 4.24
+        "yield": 4.31
       },
       {
         "ticker": "ROP",
         "name": "로퍼 테크놀로지스",
-        "price": 455.86,
-        "change": 0.0,
+        "price": 452.36,
+        "change": -0.77,
         "tier": 3,
-        "rank": 154,
+        "rank": 153,
         "date": "2027-01-04",
         "d_day": 3,
         "yield": 0.88
       },
       {
-        "ticker": "KDP",
-        "name": "큐리그 닥터 페퍼",
-        "price": 33.09,
-        "change": 0.0,
-        "tier": 3,
-        "rank": 169,
-        "date": "2027-01-04",
-        "d_day": 3,
-        "yield": 2.78
-      },
-      {
         "ticker": "RJF",
         "name": "레이먼드 제임스 파이낸셜",
-        "price": 151.23,
-        "change": 0.0,
+        "price": 150.01,
+        "change": -0.81,
         "tier": 3,
         "rank": 171,
         "date": "2027-01-04",
         "d_day": 3,
-        "yield": 1.59
+        "yield": 1.6
+      },
+      {
+        "ticker": "KDP",
+        "name": "큐리그 닥터 페퍼",
+        "price": 33.01,
+        "change": -0.24,
+        "tier": 3,
+        "rank": 179,
+        "date": "2027-01-04",
+        "d_day": 3,
+        "yield": 2.79
       },
       {
         "ticker": "CAH",
         "name": "카디널 헬스",
-        "price": 282.94,
-        "change": 0.0,
+        "price": 280.96,
+        "change": -0.7,
         "tier": 3,
-        "rank": 182,
+        "rank": 185,
         "date": "2027-01-04",
         "d_day": 3,
         "yield": 0.73
@@ -3937,21 +2471,21 @@
       {
         "ticker": "CSCO",
         "name": "시스코 시스템즈",
-        "price": 137.38,
-        "change": 0.0,
+        "price": 134.31,
+        "change": -2.23,
         "tier": 4,
-        "rank": 254,
+        "rank": 252,
         "date": "2027-01-04",
         "d_day": 3,
-        "yield": 1.22
+        "yield": 1.25
       },
       {
         "ticker": "PWR",
         "name": "콴타 서비시스",
-        "price": 669.24,
-        "change": 0.0,
+        "price": 659.3,
+        "change": -1.49,
         "tier": 4,
-        "rank": 292,
+        "rank": 289,
         "date": "2027-01-04",
         "d_day": 3,
         "yield": 8.0
@@ -3959,19 +2493,19 @@
       {
         "ticker": "APD",
         "name": "에어 프로덕츠 앤 케미컬스",
-        "price": 293.59,
-        "change": 0.0,
+        "price": 289.08,
+        "change": -1.54,
         "tier": 4,
-        "rank": 334,
+        "rank": 331,
         "date": "2027-01-04",
         "d_day": 3,
-        "yield": 2.47
+        "yield": 2.5
       },
       {
         "ticker": "RSG",
         "name": "리퍼블릭 서비스",
-        "price": 251.16,
-        "change": 0.0,
+        "price": 250.05,
+        "change": -0.44,
         "tier": 4,
         "rank": 371,
         "date": "2027-01-04",
@@ -3981,24 +2515,24 @@
       {
         "ticker": "VMRK",
         "name": "Vivmark Residential",
-        "price": 67.02,
-        "change": 0.0,
+        "price": 66.08,
+        "change": -1.4,
         "tier": 5,
-        "rank": 432,
+        "rank": 431,
         "date": "2027-01-04",
         "d_day": 3,
-        "yield": 4.19
+        "yield": 4.25
       },
       {
         "ticker": "ESS",
         "name": "에섹스 프라퍼티 트러스트",
-        "price": 275.63,
-        "change": 0.0,
+        "price": 271.7,
+        "change": -1.43,
         "tier": 5,
-        "rank": 473,
+        "rank": 472,
         "date": "2027-01-04",
         "d_day": 3,
-        "yield": 3.76
+        "yield": 3.81
       }
     ]
   }
